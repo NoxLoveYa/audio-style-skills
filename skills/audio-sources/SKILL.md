@@ -33,7 +33,8 @@ project folder** with the full path to the script, so that files land in the pro
 |---|---|
 | `search "wooden door creak"` | lists title, author, licence, length, source page and file link. Options: `--kind sfx` or `music`, `--license cc0,by`, `--source openverse`, `archive` or `freesound`, `--min` and `--max` seconds, `--limit`, `--json`. Only CC0 and CC BY unless you name others |
 | `fetch ID_OR_RESULT --into DIR` | downloads a result and writes its record |
-| `add FILE --title --author --url --license --license-url --changes` | records a file you got by hand, or renews the record of one you edited |
+| `add FILE --title --author --url --license --license-url` | records a file you got by hand |
+| `add NEW --from ORIGINAL --changes "trimmed"` | records an edited file with the facts of its original; repeat `--from` for a layered sound |
 | `measure FILE...` | length, loudness, true peak, silence at both ends, onsets, brightness, channels; `--json` |
 | `page FILES_OR_DIR --out audition.html` | one listening page: play, loop, keep / change / drop, notes, copy the feedback. Folders become groups: one per place |
 | `credits [DIR]` | writes `CREDITS.md`, and fails when a file has no record or changed since |
@@ -51,7 +52,7 @@ Commit it with them.
 3. Open the source page of each. Read the licence **there**, and the description.
 4. `fetch`, then `measure`.
 5. `page`, and send it with one question per sound.
-6. Take their feedback, change, send again. After each edit: `add FILE --changes "trimmed, mono"`. Commands: `references/searching.md`
+6. Take their feedback, change, send again. After each edit: `add NEW --from ORIGINAL --changes "..."`. Commands: `references/searching.md`
 7. `credits` before anything ships.
 
 ## Reading the numbers

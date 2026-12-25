@@ -3,7 +3,7 @@
 ## Three piles
 
 - **Fixed:** what they said, showed or played. "Handmade", "a bit funny", the film's length, a track they love, a logo sound they own.
-- **Implied:** what follows from use. A phone plays little bass. A feed often starts muted. A footstep is heard a thousand times. A
+- **Implied:** what follows from use. A phone plays little bass `(?)`. A feed often starts muted. A footstep is heard a thousand times. A
   product film is a commercial use, so non-commercial licences are out.
 - **Open:** yours. Say your choice in a line, so that they can object early.
 

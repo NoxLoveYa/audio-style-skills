@@ -72,8 +72,8 @@ Decide what ends a state. Music that flips every few seconds is worse than none.
 
 ## Loudness
 
-Sony's recommendation for its platforms: about -24 LUFS over a stretch of play for home consoles, -18 for portable, each within 2, peaks
-at or below -1 dBTP. Measure half an hour of real play, not the single files. Within a set, compare the files with each other.
+Sony's recommendation, as others report it: about -24 LUFS over a stretch of play for home consoles, -18 for portable, each within 2,
+peaks at or below -1 dBTP `(?)`. Measure half an hour of real play, not the single files. Within a set, compare the files with each other.
 
 ## Everyone can play
 

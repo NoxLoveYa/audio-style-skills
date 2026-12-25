@@ -1,7 +1,8 @@
 # Sources
 
 Facts, dates and numbers come from the pages below, opened on 25 December 2026; the wording is ours. Everything not listed is common craft
-knowledge or a guess, and numbers of that kind carry `(?)`, "about" or "a habit". No sounds, texts or code from these sources are in this repo.
+knowledge or a guess, and numbers of that kind carry `(?)`, "about" or "a habit". No sounds, texts or code from these sources are in this
+repo, except `install.ps1`, which is adapted from art-style-skills (same author, MIT).
 
 ## Tools we point to
 

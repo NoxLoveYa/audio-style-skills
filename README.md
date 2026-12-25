@@ -85,11 +85,11 @@ Names of games, films and products describe sounds; nothing from them is include
 
 ## Built with and thanks to
 
-No text, code or sound was copied from any of these.
+`install.ps1` is adapted from art-style-skills, by the same author. Apart from that, no text, code or sound was copied from any of these.
 
 | Project | What we took from it | Its licence |
 |---|---|---|
-| [art-style-skills](https://github.com/NoxLoveYa/art-style-skills) | the philosophy and the shape of the pages | MIT |
+| [art-style-skills](https://github.com/NoxLoveYa/art-style-skills) | the philosophy, the shape of the pages, the installer | MIT |
 | [sfx-skill](https://github.com/owoevan-dev/sfx-skill) by owoevan-dev | optional helper for making effects; the idea of a listening page with keep / change / drop | MIT |
 | [music-skill](https://github.com/owoevan-dev/music-skill) by owoevan-dev | optional helper for making music; the same idea | MIT |
 | [vibe-motion/sound](https://github.com/vibe-motion/sound) | the idea to use what people who did hear a sound left behind: downloads, ratings, descriptions | none stated, so the idea only |

@@ -53,7 +53,8 @@ present the best of a bad list as found.
 
 ## Small edits
 
-With FFmpeg, always into a new file, then record the change with `add`:
+With FFmpeg, always into a new file, then `add NEW --from ORIGINAL --changes "trimmed, mono"`. A sound layered from several recordings
+gets one `--from` for each, so that every author stays in the credits.
 
 | Edit | Command |
 |---|---|
