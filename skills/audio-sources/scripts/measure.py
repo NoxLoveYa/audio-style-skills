@@ -52,10 +52,14 @@ def _samples(program, path, channels, rate, duration):
     stride = max(int(duration * rate) // _SPECTRA, spectrum.SIZE)
     command = [program, "-v", "error", "-nostdin", *ffmpeg.INPUT_GUARD, "-i", path, "-map", "0:a:0",
                "-ac", str(channels), "-ar", str(rate), "-f", "f32le", "-"]
-    peaks, squares, blocks = [], [], []
-    frames, next_block, block = 0, 0, None
+    peaks: list[float] = []
+    squares: list[float] = []
+    blocks: list[list[float]] = []
+    frames, next_block = 0, 0
+    block: list[float] | None = None
     with tempfile.TemporaryFile() as log:
         with subprocess.Popen(command, stdout=subprocess.PIPE, stderr=log) as process:
+            assert process.stdout is not None
             try:
                 while data := process.stdout.read(window * channels * 4):
                     chunk = array("f")
@@ -96,7 +100,7 @@ def _onsets(squares, step):
     levels = [_db(math.sqrt(value)) for value in squares]
     loudest = max(levels, default=-math.inf)
     threshold = max(-50.0, loudest - 30)
-    onsets = []
+    onsets: list[float] = []
     for index, level in enumerate(levels):
         before = min(levels[max(index - 5, 0):index], default=-math.inf)
         if level > threshold and level - max(before, -120) >= 9:
@@ -114,7 +118,7 @@ def measure(path, tools):
         raise AudioError("no audio found in it.")
     channels, rate = int(stream.get("channels") or 1), int(stream.get("sample_rate") or 48000)
     try:
-        estimate = float((info.get("format") or {}).get("duration"))
+        estimate = float((info.get("format") or {}).get("duration", 0))
     except (TypeError, ValueError):
         estimate = 0.0
     window, frames, peaks, squares, blocks = _samples(program, absolute, channels, rate, estimate)

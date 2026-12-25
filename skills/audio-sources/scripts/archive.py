@@ -48,7 +48,7 @@ def _words(query):
 def _files(identifier, data):
     """One entry per sound of an item: the original where it is audio, not every copy made from it."""
     meta = data.get("metadata") or {}
-    groups = {}
+    groups: dict[str, list[dict]] = {}
     for file in data.get("files") or []:
         name = str(file.get("name", ""))
         if not name or str(file.get("private")) == "true" or PurePosixPath(name).suffix.lower() not in EXTENSIONS:
@@ -90,7 +90,7 @@ def search(query, kind, wanted, minimum, maximum):
         ("q", f"({terms}) AND mediatype:audio AND licenseurl:({clauses})"),
         ("fl[]", "identifier"), ("fl[]", "licenseurl"), ("rows", ITEMS), ("output", "json")])
     docs = (_get(url).get("response") or {}).get("docs", [])
-    found = []
+    found: list[tuple[int, int, int, dict]] = []
     for position, doc in enumerate(docs):
         identifier = str(doc.get("identifier", ""))
         # The licence filter runs again here: an item that fails it is not even opened.

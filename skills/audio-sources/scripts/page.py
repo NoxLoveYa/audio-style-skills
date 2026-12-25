@@ -101,7 +101,7 @@ def build(arguments, out, title=None, force=False, ffmpeg_path=None):
             raise AudioError(f"{out} exists and is not a page made by this tool: pick another --out, or pass --force.")
     sounds = list(_sounds(arguments, ffmpeg.find(ffmpeg_path)[1]))
     title = clean(title) or "Audition"
-    groups = {}
+    groups: dict[str, list[dict]] = {}
     for sound in sounds:
         groups.setdefault(sound["group"], []).append(sound)
     body, number = [], 0

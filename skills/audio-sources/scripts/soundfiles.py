@@ -26,7 +26,7 @@ def walk(folder):
 
 def collect(arguments):
     """Files, folders and patterns (the Windows shell expands none) to a list of files."""
-    found = {}
+    found: dict[str, Path] = {}
     for argument in arguments:
         if os.path.isdir(argument):
             matches = list(walk(argument))
