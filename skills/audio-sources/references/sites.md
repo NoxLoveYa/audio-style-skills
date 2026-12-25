@@ -3,12 +3,17 @@
 Read on 25 December 2026 unless marked "not checked". Terms change: open the page again before you ship. A site's licence and the licence
 of one file on it are two things.
 
+**Before you open a site's pages, read its `/robots.txt`** and respect it, also when a page would load. It names the bots and the paths that
+are closed to them; look for your own name as well as for `*`. Where you are shut out, use the official API under its terms or a record
+elsewhere, such as Openverse's, and give the person the links to open. Until they have looked, write "licence as recorded by Openverse,
+not confirmed".
+
 ## Search by sound
 
 | Site | Good for | Know this |
 |---|---|---|
-| **Openverse** (https://openverse.org) | first search for effects and music under open licences; no account | It gathers from other sites, Freesound and Jamendo among them, and does not verify licences: open the original page. Without an account it allows few searches a day (10 by its reply headers), so plan the wording. Freesound items arrive as MP3 previews, not originals |
-| **Freesound** (https://freesound.org) | field recordings, foley, rooms, odd things | Each sound is CC0, CC BY or CC BY-NC; some old ones carry Sampling+, which bars advertising. The API's terms are separate: commercial use of the **API** is agreed with the university that runs it. Its robots file closes the search pages to bots: use Openverse or the API, or let the person search |
+| **Openverse** (https://openverse.org) | first search for effects and music under open licences; no account | It gathers from other sites, Freesound and Jamendo among them, and does not verify licences: the original page decides, opened by you or by the person. Without an account it allows few searches a day (10 by its reply headers), so plan the wording. Freesound items arrive as MP3 previews, not originals |
+| **Freesound** (https://freesound.org) | field recordings, foley, rooms, odd things | Each sound is CC0, CC BY or CC BY-NC; some old ones carry Sampling+, which bars advertising. The API's terms are separate: commercial use of the **API** is agreed with the university that runs it. Its robots file closes search, browsing and the API paths among others to all bots, and the **whole site** to some by name, ClaudeBot and GPTBot among them. An agent this covers opens no page there: it uses the API with the person's key and under its terms, or Openverse's record, and the person opens the links |
 | **Internet Archive** (https://archive.org) | old recordings, radio, live music, noises | The uploader sets the licence field and it can be wrong. Much is there without a right to reuse it |
 | **sfxmint** (https://sfxmint.com) | short effects for apps and games | The public library is CC0 by its own statement, with 3 free downloads a day. Sounds made to order there have another licence and come from AI: tell the person, some projects do not want that |
 

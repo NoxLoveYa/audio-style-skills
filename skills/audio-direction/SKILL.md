@@ -7,8 +7,6 @@ metadata:
 
 # Audio direction
 
-These skills describe **what a sound is made of**, where to find it and how to notice when it slips.
-
 **You cannot hear.** Say so once. Report titles, descriptions, measurements and pictures of the sound as what they are, and never write
 that something sounds good. A person listens and decides.
 
@@ -18,13 +16,15 @@ taste.
 ## A short way of working
 
 1. **Read the request**, and the picture it belongs to. `references/reading-the-request.md`
-2. **Name the sound** in one line: style, a touchstone, mood, one thing it is not. "Tabletop puppet film: wood, cloth and small clumsy
-   thuds, dry and close, not a cartoon slide-whistle."
+2. **Name the sound** in one line: style, a touchstone, mood, one thing it is not, and its **limits**: where the highs stop, how much
+   bass, which room, whether it must live on a phone. "Tabletop puppet film: wood, cloth, small clumsy thuds, no slide-whistle; nothing
+   sharp above 6 kHz, no deep bass, one small room, has to work on a phone."
 3. **Load** one style page and one use page. Rarely more.
 4. **Get references** with a name and a time code. `references/references-and-rights.md`
 5. **Decide five things** before collecting files: material, envelope, space, brightness and pitch, density and silence.
    `references/fundamentals.md`
-6. **Small test:** the three sounds that matter most, or ten seconds of film. Let the person listen. Then the rest.
+6. **Small test:** the three sounds that matter most, or ten seconds of film. Let the person listen. Then the rest. Where a miss is likely
+   (creatures, soft materials like clay, slowed animal recordings), bring two or three candidates with different ideas, not one.
 7. **Match check** each round: `references/match-check.md`
 
 A small job needs two or three of these steps.
@@ -58,7 +58,7 @@ Words that fit several sounds:
 - **"Satisfying"**: usually a crisp start, a little weight and a short end, on time.
 - **"Premium"**: usually fewer, softer, shorter sounds; sometimes real materials.
 
-If a wrong guess wastes real work, ask once with two examples. Otherwise choose, say so in one line and go on.
+If a wrong guess wastes real work, ask once with two examples. Otherwise choose, and say so in one line.
 
 Not listed? Any direction is possible: write the half-page in `references/fundamentals.md`.
 
@@ -71,7 +71,7 @@ Not listed? Any direction is possible: write the half-page in `references/fundam
 | **Combine** | nothing fits whole: a real start with a made body, or one recording for weight and one for detail |
 | **Silence** | the picture already says it, it would repeat all day, or the next moment should land |
 
-Finding is `audio-sources`. For making, two optional helpers, not included: `sound-effects` (https://github.com/owoevan-dev/sfx-skill) and
+Finding: `audio-sources`. Making: two optional helpers, not included: `sound-effects` (https://github.com/owoevan-dev/sfx-skill) and
 `music-production` (https://github.com/owoevan-dev/music-skill). Without them: search, trim and layer, or hand over a clear brief.
 
 ## Mixing styles

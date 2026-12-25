@@ -40,8 +40,11 @@ What the memory means (our arithmetic): all SNES samples together lasted under 4
 ## Envelope and space
 
 - Chip: instant start, volume in steps, abrupt end. Most effects under half a second `(?)`.
-- PS1: soft top, short tail, then the reverb. Lower sample rates such as 11-22 kHz `(?)` leave a dull, grainy edge. That is a better tool
-  than heavy bit crushing, which says "effect", not "console".
+- **PS1 is a treatment. Say it in numbers** when you name the sound: mono; a sample rate such as 11-22 kHz `(?)`; packed to 4 bits a
+  sample (ADPCM), the only sample format of its sound chip; cut short; one shared reverb behind it. In one game set
+  "PS1" was first read as "dull", and the top was turned down: that gives a muffled modern sound. Command:
+  `audio-sources/references/searching.md`.
+- Heavy bit crushing says "effect", not "console".
 - The same reverb on everything is right here.
 
 ## Pitch and music
@@ -61,9 +64,9 @@ What the memory means (our arithmetic): all SNES samples together lasted under 4
 
 - **Film:** chips work as punctuation over a modern mix. A whole minute of raw pulse waves tires; a filter on the top or real drums help.
 - **Game:** faithful or homage? Faithful keeps the voice count and cuts sounds off. Homage keeps the waves and lets everything ring.
-- **PS1 footsteps and doors:** two to four short mono takes per surface, duller than you would like, slight pitch changes, one room for
-  the whole level, added by the engine rather than baked into the files. Commands for mono and sample rate:
-  `audio-sources/references/searching.md`. In Resident Evil each door is a scene of its own: a door, black around it, and the clean sample
+- **PS1 footsteps and doors:** two to four short mono takes per surface, clearly different from each other, slight pitch changes, one room
+  for the whole level, added by the engine rather than baked into the files. A metal door keeps its ring in the middle, or it turns into a
+  boom. In Resident Evil each door is a scene of its own: a door, black around it, and the clean sample
   of a handle being turned. So keep handle, hinge and thud separate, with gaps. Load `horror-dark.md` for when to play them.
 - **Interface:** one or two notes. Pulse waves are piercing on headphones; keep them low in level.
 

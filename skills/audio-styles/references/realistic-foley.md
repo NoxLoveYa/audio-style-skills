@@ -11,7 +11,7 @@ Two directions: **as it was** (documentary, plain) and **closer than life** (eve
 
 - You know at once what is touched, by what, and where.
 - Many small parts rather than one big sound.
-- No two takes the same.
+- No two takes the same, and you can tell: another part of the foot, another weight, not one take shifted in pitch.
 - The room is there, even when nothing happens.
 
 ## Material and source

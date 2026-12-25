@@ -13,8 +13,8 @@ Pointers, not rules. You cannot hear a track: choose by title, tags, description
 
 ## Does it need music?
 
-Music tells people what to feel and carries them over cuts. It also covers small sounds and makes different films alike. Try the scene
-with effects and room only; if it holds, use music later, or shorter.
+Music carries people over cuts. It also covers small sounds and makes films alike. Try the scene with effects and room only; if it holds,
+use music later, or shorter.
 
 ## Say what you want
 
@@ -40,7 +40,7 @@ no claps."
 - Frames per beat = frame rate x 60 / BPM. At 30 frames a second: 120 BPM is 15, 100 is 18, 90 is 20. At 24: 120 is 12, 90 is 16. Whole
   numbers make cutting easy.
 - To land a bar line on a moment: BPM = 60 x beats / seconds. A turn at 12 s after 20 beats means 100.
-- Tempo written on a site may be half or double. Check it against the onsets that `measure` lists.
+- Tempo written on a site may be half or double.
 - Fast cutting does not need fast music. Half the speed under quick pictures seems sure of itself.
 
 ## Form
@@ -49,15 +49,22 @@ no claps."
 - Better a strong 20 seconds than the whole piece. Start inside the track if its best part is there.
 - For a voice: few notes in the range of speech, no solo, no singing.
 
+## Find bars, chords and the end without ears
+
+1. **Tempo** from the page, then the onsets from `measure`: which grid do they fall on? Dense music shows few.
+2. **Chords and repeats** from a note picture: the bass changes on bar lines, and equal bars look equal.
+3. **The real ending** is in the last seconds of the file: the last note and its tail.
+
+Commands: `audio-sources/references/searching.md`. This finds places to cut. Whether a join stumbles, a person has to hear.
+
 ## Fit a track to a cut
 
 1. Mark the turn and the name in the film. Mark the lift and the last note in the track.
-2. Put the track's **ending** on the film's ending, its start on the start.
+2. Move the track's **written ending** to the film's ending, its start to the start.
 3. Take the surplus out of the middle: whole bars, from one bar line to another with the same instruments playing, join under a loud
    effect.
 4. Move pictures by a few frames if that helps. That is quicker than bending music.
 5. A small stretch of 2-3 % `(?)` is seldom noticed; more is.
-6. No fade-out on a film that ends on a name.
 
 Cutting is a change to the work: the licence has to allow it.
 

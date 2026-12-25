@@ -37,7 +37,8 @@ measurement.
   an ideal. Hiss raises it, so a noisy dull file can look bright.
 - Tuned sounds near music want its key, or no clear pitch at all. Two notes going up usually read as yes, down as no or closed; it is a
   habit, and context can turn it round.
-- Small speakers lose most of the bass `(?)`. If the low part carries the meaning, add something in the middle that says the same.
+- Speakers as small as a phone's typically fade below something like 800 Hz. If the low part carries the meaning, add something in the middle that says the
+  same. `match-check.md` measures what is left.
 
 ## 5. Density and silence
 
@@ -45,6 +46,8 @@ measurement.
 - Walter Murch's working limit: of one kind of sound, people follow about two and a half at once; spread over different kinds, about five
   layers in any five seconds. Beyond that it becomes one mass.
 - Murch also found that with one or two people walking, steps have to match the feet; from three on they become a texture.
+- What sounds at the same moment in the same band hides the quieter one. Two good sounds can each be right and still cancel out: drop one,
+  move it, or thin it. Measuring it: `match-check.md`.
 - Loud needs quiet next to it. Half a second of nearly nothing `(?)` before a hit does more than extra decibels.
 - "Silence" is rarely digital zero in a real place: a room tone keeps it alive. In a flat, graphic film zero is fine.
 - Repetition is density over time. What returns every few seconds wants to be shorter, softer and varied.
@@ -71,7 +74,7 @@ takes. Put two in one room. All of it needs a licence that allows changes.
    density and silence. Then say **how the words meet**: do the moths sort the post, or is it an ordinary office with moths in it? That
    sentence is the idea, and the one thing worth asking.
 2. **Collect** five references, from any medium, each for one job.
-3. **Write:** Touchstones. At a glance, in four lines. Material and source, with search words and what to refuse. Envelope and space.
+3. **Write:** Touchstones. At a glance, in four lines, with the limits: highs, bass, room, phone. Material and source, with search words and what to refuse. Envelope and space.
    Pitch and music. Silence and density. In this film, game or interface. What pulls it to a neighbour. What to measure, what to ask.
 4. **Test** it with three sounds that differ: a small one, a big one, a bed.
 

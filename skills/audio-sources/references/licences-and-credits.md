@@ -27,13 +27,13 @@ CC0 covers what the uploader owned. It does not free a voice, a trademark, or a 
 
 ## When it is unclear
 
-Leave the file out, or ask. Ask the author on the source page, or the person you work for. Signs that it is unclear:
+Leave the file out, or ask. Ask the person you work for; they can write to the author. Signs that it is unclear:
 
 - The page and the file name different licences, or the licence version is missing.
 - The uploader is plainly not the author: film, game, chart music, a famous voice.
 - The description adds conditions: "free, but tell me", "not for games".
 - Another uploader has the same sound with another licence.
-- You cannot open the source page any more.
+- The source page is gone. A page that a robots file closes to you is not gone: the person opens it and confirms.
 
 Do not reason your way to a yes. Another file is cheaper than a claim. Write the open question where the person sees it, with the file
 kept **out** of the build.

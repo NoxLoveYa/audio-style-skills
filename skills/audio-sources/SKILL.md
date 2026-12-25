@@ -37,7 +37,7 @@ project folder** with the full path to the script, so that files land in the pro
 | `add NEW --from ORIGINAL --changes "trimmed"` | records an edited file with the facts of its original; repeat `--from` for a layered sound |
 | `measure FILE...` | length, loudness, true peak, silence at both ends, onsets, brightness, channels; `--json` |
 | `page FILES_OR_DIR --out audition.html` | one listening page: play, loop, keep / change / drop, notes, copy the feedback. Folders become groups: one per place |
-| `credits [DIR]` | writes `CREDITS.md`, and fails when a file has no record or changed since |
+| `credits [DIR]` | writes `CREDITS.md`, and fails when a file has no record or changed since. It looks into every subfolder, your renders and mixes included: keep the sources in a folder of their own and name that one |
 
 Openverse is the default and needs no account. Freesound needs a free key in `FREESOUND_API_KEY`; ask the person to set it, and never
 print it or save it in the project.
@@ -49,7 +49,8 @@ Commit it with them.
 
 1. Write the list: event or moment, material, length, how many takes.
 2. Search each with two or three wordings. Keep three candidates that differ in an idea.
-3. Open the source page of each. Read the licence **there**, and the description.
+3. Read licence and description on the source page of each, if the site's robots file lets you open it. If not (Freesound, for some
+   agents), use the API or the Openverse record, and give the person the links to open and confirm. `references/sites.md`
 4. `fetch`, then `measure`.
 5. `page`, and send it with one question per sound.
 6. Take their feedback, change, send again. After each edit: `add NEW --from ORIGINAL --changes "..."`. Commands: `references/searching.md`

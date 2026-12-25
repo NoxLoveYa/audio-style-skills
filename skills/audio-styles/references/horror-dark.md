@@ -28,6 +28,9 @@ Name the fear first; each has its own sound:
 - **Body:** breath, cloth, wet, teeth. A little is enough.
 - **Bent familiar things:** a music box, a child's toy, a voice, slowed or pitched down. Well-worn, so ask whether they want the classic.
 - Bowed metal, bowed cymbal, scraped strings and slowed animal calls give tone without a tune.
+- **A metal door** has to ring in the middle: several tones that do not fit together, somewhere around 400-2000 Hz `(?)`. With only the low
+  thud it is a boom, and could be anything. `measure` shows it: the brightness sits near the thud.
+- Slowed animals and creatures often miss. Bring two or three with different ideas.
 - Search: "metal groan", "rusty hinge", "pipe resonance", "bowed cymbal", "distant thud", "radio static", "fluorescent buzz", "wind
   drone", "wood creak slow".
 - Leave out: "horror" packs with screams and evil laughs, thunder, wolf howls, church bells, files with music inside, jump-scare stings
@@ -39,7 +42,7 @@ Name the fear first; each has its own sound:
 - Hard starts are rare and kept for what matters.
 - Wrong space is unsettling: a dry whisper in a big hall, a big echo in a cupboard.
 - Dark in the top, with one thin bright thing in it: a hinge, a drip, a glass edge.
-- Very low tones add weight in a cinema and mostly vanish on a phone `(?)`; add a rasp in the middle.
+- Very low tones add weight in a cinema and mostly vanish on a phone; add a rasp in the middle.
 
 ## Pitch and music
 
@@ -64,7 +67,9 @@ Name the fear first; each has its own sound:
   one reverb behind them. Change of surface is news: wood to metal grate says "somewhere else". Let a far step answer now and then, not on
   a fixed timer.
 - **PS1 horror, doors:** three parts with gaps: handle, hinge, thud. Then the new room's air, before anything else. Locked: a short dead
-  rattle, always the same, so that it is understood. Treatment of the samples: `retro-chip.md`.
+  rattle, always the same, so that it is understood.
+- **"PS1" names a treatment**, not a mood: sample rate, 4-bit samples, mono, short. Load `retro-chip.md` for it. A sound with the top turned
+  down is only dull.
 - **Game in general:** signals the player needs stay clear and learnable. Fear comes from what they mean.
 - **Interface:** menus can be nearly silent. One dry paper or metal tick.
 - **Care:** sudden loud peaks hurt on headphones. Keep the shock under the ceiling of the mix; contrast does the work. Tell people when

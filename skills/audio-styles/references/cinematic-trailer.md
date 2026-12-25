@@ -53,7 +53,7 @@ car and phone launches.
 
 - **Launch film:** scale has to be earned by the product. A calendar app with war drums is a parody. Often the shape is right (small,
   build, gap, name) and the materials should come from another page: wood for clay, tones for software.
-- **On a phone** the sub is gone `(?)`. The hit needs a middle: a knock, a crack, a note.
+- **On a phone** the sub is gone. The hit needs a middle: a knock, a crack, a note.
 - **Game:** for boss entry, title and ending. In play, long tails and rises cover signals.
 - **Interface:** none, apart from a very small version for one rare achievement.
 

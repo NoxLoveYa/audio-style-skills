@@ -8,8 +8,7 @@ metadata:
 
 # Sound for games
 
-Pointers, not rules. A film plays once in one order. A game repeats, overlaps and waits, and the player causes it. Load one page of
-`audio-styles` for the sound.
+Pointers, not rules. A game repeats, overlaps and waits, and the player causes it. Load one page of `audio-styles` for the sound.
 
 ## Start from events
 
@@ -28,8 +27,9 @@ Read the project for the events that exist already: animation markers, signals, 
 
 - The more often, the **shorter, softer and plainer**. Character belongs to rare sounds.
 - Takes `(?)`: 4-6 for steps and hits, 2-3 for common actions, 1 for signals that must be recognised.
+- **How different?** Steps and hits clearly: other contact, weight, length, so that `measure` shows it too. Interface and warning signals
+  nearly the same on purpose, at most a touch of level `(?)`. Write it into the list, or someone "repairs" it.
 - Never the same take twice in a row; small random changes, about a semitone and 1-2 dB `(?)`. Godot, Unity and Unreal have tools for it.
-  Wide pitch changes turn one person into several.
 - Real takes beat pitch changes. One long recording of steps can be cut into many.
 
 **Footsteps:** heel and toe in one file or two, start tight on the contact, triggered by the animation, not a timer. Change with surface
@@ -55,7 +55,7 @@ Simplest thing that works, in this order:
 4. **Short sections** chosen on the go. Untitled Goose Game cut two performances of each prelude into small pieces with ringing tails, and
    picks by what the goose does.
 
-Decide what ends a state. Music that flips every few seconds is worse than none.
+Decide what ends a state, so that music does not flip every few seconds.
 
 ## Space
 
@@ -68,7 +68,8 @@ Decide what ends a state. Music that flips every few seconds is worse than none.
 
 - Limit how many of one kind may play at once; drop the oldest or farthest.
 - Lower music and beds briefly for a signal, rather than making the signal louder.
-- Give each important signal its own part of the spectrum and its own rhythm.
+- Give each important signal its own part of the spectrum and its own rhythm. In the same band at the same moment one hides the other;
+  `audio-direction/references/match-check.md` measures that, and what a phone leaves: in one game set a boiler loop fell by 17 dB.
 
 ## Loudness
 
