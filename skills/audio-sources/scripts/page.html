@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="audio.py page">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; media-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #f4f2ee; --card: #fffefb; --ink: #23211e; --soft: #6a655d; --line: #ddd8cf; --button: #efece5;
+  --accent: #2f6f6a; --on-accent: #fff; --keep: #2f7048; --change: #8a5a10; --drop: #a03f35;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #161719; --card: #1f2124; --ink: #e8e6e1; --soft: #a5a199; --line: #34373c; --button: #2a2d31;
+    --accent: #7cc0b9; --on-accent: #10201f; --keep: #82c99b; --change: #e0b060; --drop: #e8938a;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
+header.top { position: sticky; top: 0; z-index: 2; background: var(--bg); border-bottom: 1px solid var(--line); }
+header.top .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding-top: 10px; padding-bottom: 10px; }
+h1 { margin: 0; font-size: 19px; flex: 1 1 220px; min-width: 0; overflow-wrap: anywhere; }
+h1 small { display: block; font-size: 13px; font-weight: 400; color: var(--soft); }
+h2 { font-size: 15px; margin: 28px 0 10px; overflow-wrap: anywhere; }
+h2 small { color: var(--soft); font-weight: 400; margin-left: 4px; }
+h3 { margin: 0; font-size: 16px; overflow-wrap: anywhere; }
+p { margin: 0; }
+button { font: inherit; color: var(--ink); background: var(--button); border: 1px solid var(--line); border-radius: 8px; min-height: 40px; padding: 6px 14px; cursor: pointer; }
+button:hover { border-color: var(--soft); }
+button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); font-weight: 600; }
+button.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr)); gap: 14px; }
+.sound { display: flex; flex-direction: column; gap: 10px; min-width: 0; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px; }
+.sound:focus, .sound:focus-within { border-color: var(--accent); }
+.sound.playing { box-shadow: inset 4px 0 0 var(--accent); }
+.sound[data-state="drop"] h3 { text-decoration: line-through; color: var(--soft); }
+.facts { display: flex; flex-wrap: wrap; gap: 2px 14px; color: var(--soft); font-size: 13px; }
+.facts a { color: var(--accent); }
+.licence { color: var(--ink); }
+.missing, .problem { color: var(--drop); }
+.file { color: var(--soft); font: 12px/1.3 ui-monospace, Consolas, monospace; overflow-wrap: anywhere; margin-top: -6px; }
+.transport { display: flex; align-items: center; gap: 10px; margin-top: auto; }
+.play { min-width: 76px; }
+input[type="range"] { accent-color: var(--accent); min-width: 0; }
+.seek { flex: 1; height: 32px; }
+.volume { display: flex; align-items: center; gap: 10px; font-size: 13px; color: var(--soft); }
+.volume input { flex: 1; max-width: 180px; height: 24px; }
+.verdict { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.verdict [data-verdict="keep"][aria-pressed="true"] { background: var(--keep); border-color: var(--keep); }
+.verdict [data-verdict="change"][aria-pressed="true"] { background: var(--change); border-color: var(--change); }
+.verdict [data-verdict="drop"][aria-pressed="true"] { background: var(--drop); border-color: var(--drop); }
+textarea { font: inherit; width: 100%; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; resize: vertical; }
+textarea::placeholder { color: var(--soft); }
+.feedback { margin: 32px 0; }
+.feedback textarea { font: 12px/1.5 ui-monospace, Consolas, monospace; min-height: 180px; }
+.keys { color: var(--soft); font-size: 13px; margin: 14px 0 0; }
+kbd { font: 12px ui-monospace, Consolas, monospace; border: 1px solid var(--line); border-radius: 4px; padding: 0 5px; }
+@media (hover: none) { .keys { display: none; } }
+@media (max-width: 480px) {
+  h1 { flex-basis: 100%; }
+  header.top button { flex: 1; }
+  .volume input { max-width: none; }
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<h1>{{TITLE}}<small><span>{{COUNT}}</span> &middot; <span id="tally">none judged yet</span></small></h1>
+<button type="button" id="stop">Stop all</button>
+<button type="button" id="copy" class="primary">Copy feedback</button>
+</div></header>
+<main class="wrap">
+<p class="keys"><kbd>&uarr;</kbd> <kbd>&darr;</kbd> move &middot; <kbd>space</kbd> play or pause &middot; <kbd>L</kbd> loop &middot; <kbd>1</kbd> keep <kbd>2</kbd> change <kbd>3</kbd> drop &middot; <kbd>N</kbd> note, <kbd>Esc</kbd> to leave it &middot; <kbd>+</kbd> <kbd>-</kbd> volume &middot; <kbd>S</kbd> stop all</p>
+{{BODY}}
+<section class="feedback">
+<h2>Feedback</h2>
+<textarea id="feedback" readonly aria-label="Feedback as JSON"></textarea>
+<p id="status" role="status"></p>
+</section>
+</main>
+<noscript><p class="wrap">This page needs JavaScript.</p></noscript>
+<script>
+"use strict";
+const cards = [...document.querySelectorAll(".sound")];
+const title = document.title;
+const storeKey = "audition:" + title + ":" + cards.map(card => card.dataset.file).join("|");
+const audioOf = card => card.querySelector("audio");
+const time = value => Math.floor(value / 60) + ":" + (value % 60).toFixed(1).padStart(4, "0");
+
+function feedback() {
+  return {
+    page: title,
+    sounds: cards.map(card => ({
+      file: card.dataset.file,
+      title: card.dataset.title,
+      group: card.dataset.group,
+      verdict: card.dataset.state || null,
+      note: card.querySelector(".note").value.trim(),
+      volume: Number(card.querySelector(".volume input").value)
+    }))
+  };
+}
+
+function refresh() {
+  const data = feedback();
+  document.getElementById("feedback").value = JSON.stringify(data, null, 2);
+  const count = verdict => data.sounds.filter(sound => sound.verdict === verdict).length;
+  const parts = ["keep", "change", "drop"].filter(count).map(verdict => count(verdict) + " " + verdict);
+  document.getElementById("tally").textContent = parts.length ? parts.join(", ") : "none judged yet";
+  try { localStorage.setItem(storeKey, JSON.stringify(data)); } catch (error) { /* private window */ }
+}
+
+function judge(card, verdict) {
+  card.dataset.state = card.dataset.state === verdict ? "" : verdict;
+  card.querySelectorAll("[data-verdict]").forEach(button =>
+    button.setAttribute("aria-pressed", String(button.dataset.verdict === card.dataset.state)));
+  refresh();
+}
+
+function toggle(card) {
+  const audio = audioOf(card);
+  if (!audio.paused) { audio.pause(); return; }
+  // One sound at a time so candidates compare fairly; loops keep going, as a bed under the others.
+  cards.map(audioOf).forEach(other => { if (other !== audio && !other.loop) { other.pause(); other.currentTime = 0; } });
+  audio.play().catch(() => { card.querySelector(".problem").hidden = false; });
+}
+
+function loop(card) {
+  const audio = audioOf(card);
+  audio.loop = !audio.loop;
+  card.querySelector(".loop").setAttribute("aria-pressed", String(audio.loop));
+}
+
+function volume(card, value) {
+  const slider = card.querySelector(".volume input");
+  slider.value = value;
+  audioOf(card).volume = Number(slider.value) / 100;
+  refresh();
+}
+
+function stopAll() {
+  cards.map(audioOf).forEach(audio => { audio.pause(); audio.currentTime = 0; });
+}
+
+cards.forEach(card => {
+  const audio = audioOf(card);
+  const play = card.querySelector(".play");
+  const seek = card.querySelector(".seek");
+  const playing = () => {
+    const on = !audio.paused;
+    card.classList.toggle("playing", on);
+    play.textContent = on ? "Pause" : "Play";
+    play.setAttribute("aria-label", play.textContent + " " + card.dataset.title);
+  };
+  ["play", "pause", "ended"].forEach(name => audio.addEventListener(name, playing));
+  audio.addEventListener("timeupdate", () => {
+    seek.value = audio.duration ? Math.round(1000 * audio.currentTime / audio.duration) : 0;
+  });
+  audio.addEventListener("loadedmetadata", () => {
+    const length = card.querySelector(".length");
+    if (!length.textContent && Number.isFinite(audio.duration)) length.textContent = time(audio.duration);
+  });
+  audio.addEventListener("error", () => { card.querySelector(".problem").hidden = false; });
+  play.addEventListener("click", () => toggle(card));
+  card.querySelector(".loop").addEventListener("click", () => loop(card));
+  seek.addEventListener("input", () => { if (audio.duration) audio.currentTime = audio.duration * seek.value / 1000; });
+  card.querySelector(".volume input").addEventListener("input", event => volume(card, event.target.value));
+  card.querySelectorAll("[data-verdict]").forEach(button =>
+    button.addEventListener("click", () => judge(card, button.dataset.verdict)));
+  card.querySelector(".note").addEventListener("input", refresh);
+});
+
+document.addEventListener("keydown", event => {
+  if (event.ctrlKey || event.metaKey || event.altKey) return;
+  const target = event.target;
+  const card = target.closest ? target.closest(".sound") : null;
+  if (target.tagName === "TEXTAREA") {
+    if (event.key === "Escape" && card) card.focus();
+    return;
+  }
+  const key = event.key.toLowerCase();
+  if (key === "s") { stopAll(); return; }
+  const onSlider = target.tagName === "INPUT";
+  if ((key === "arrowdown" || key === "arrowup" || key === "j" || key === "k") && !(onSlider && key.startsWith("arrow"))) {
+    const at = cards.indexOf(card);
+    const next = cards[at < 0 ? 0 : Math.min(Math.max(at + (key === "arrowdown" || key === "j" ? 1 : -1), 0), cards.length - 1)];
+    event.preventDefault();
+    next.focus();
+    next.scrollIntoView({ block: "nearest" });
+    return;
+  }
+  if (!card) return;
+  if (key === " " && (target === card || onSlider)) { event.preventDefault(); toggle(card); }
+  else if (key === "l") loop(card);
+  else if (key === "1" || key === "2" || key === "3") judge(card, ["keep", "change", "drop"][Number(key) - 1]);
+  else if (key === "n") { event.preventDefault(); card.querySelector(".note").focus(); }
+  else if (key === "+" || key === "=" || key === "-") {
+    volume(card, Number(card.querySelector(".volume input").value) + (key === "-" ? -10 : 10));
+  }
+});
+
+document.getElementById("stop").addEventListener("click", stopAll);
+document.getElementById("copy").addEventListener("click", () => {
+  const box = document.getElementById("feedback");
+  const status = document.getElementById("status");
+  const done = () => { status.textContent = "Copied. Paste it to the agent."; };
+  const byHand = () => {
+    box.focus();
+    box.select();
+    if (document.execCommand("copy")) done();
+    else status.textContent = "Press Ctrl or Cmd + C to copy the selected text.";
+  };
+  if (navigator.clipboard) navigator.clipboard.writeText(box.value).then(done, byHand);
+  else byHand();
+});
+
+// A reload keeps what was already judged and written.
+try {
+  const saved = JSON.parse(localStorage.getItem(storeKey));
+  (saved ? saved.sounds : []).forEach((sound, at) => {
+    cards[at].querySelector(".note").value = sound.note;
+    volume(cards[at], sound.volume);
+    if (sound.verdict) judge(cards[at], sound.verdict);
+  });
+} catch (error) { /* nothing saved */ }
+refresh();
+</script>
+</body>
+</html>
