@@ -1,0 +1,104 @@
+# audio-style-skills
+
+Agent skills about **sound and music with a direction**: what a style of sound is made of, where to find it, whether you may use it, and
+how to notice when a result drifts away from what was asked.
+
+They are for launch films, games, apps, websites and anything else that makes a sound, or should stay silent. They are the sibling of
+[art-style-skills](https://github.com/NoxLoveYa/art-style-skills), which does the same for the look. Each side works without the other.
+
+**Pointers, not rules.** The person's words and references come first, always. A style that is not listed gets its own half-page.
+
+**An agent cannot hear.** It can read titles and descriptions, compare measurements and look at a spectrogram. It cannot know whether
+something sounds good, and these skills tell it to say so. A person listens and decides.
+
+## Skills
+
+`audio-direction` is the entry: it reads the request, names the sound and points to the one or two others that matter.
+
+| Skill | Holds |
+|---|---|
+| `audio-direction` | reading a request, naming the sound, find / make / combine / leave silent, references, what every sound is made of, checking the match |
+| `audio-styles` | nine pages: retro and chip, realistic foley, cartoon and handmade, horror, sci-fi, fantasy, cosy and lo-fi, cinematic trailer, clean modern |
+| `audio-film` | launch films, trailers and video: spotting, silence, hits on the picture, the ending, loudness for the web |
+| `audio-game` | events, variations, footsteps and doors, loops, adaptive music, priorities, files for the engine |
+| `audio-interface` | apps and websites: when no sound is better, a small family, volume, browser rules, accessibility |
+| `audio-music` | choosing or briefing music: tempo, instruments, form, edit points, loops, found or composed |
+| `audio-sources` | sites, licences, credits, searching without ears, and the tool |
+
+Each style has one short page: touchstones, at a glance, material, envelope and space, pitch and music, silence, use, drift, check.
+
+## Install
+
+```powershell
+git clone https://github.com/NoxLoveYa/audio-style-skills.git
+cd audio-style-skills
+./install.ps1                              # copy into ~/.config/opencode/skills (OpenCode)
+./install.ps1 -Target ~/.claude/skills     # or Claude Code
+./install.ps1 -Link                        # links instead of copies: a git pull updates them
+./install.ps1 -Check                       # only check the files
+./install.ps1 -Uninstall                   # remove them again
+```
+
+Copying the folders inside `skills/` by hand works just as well. The installer never replaces a skill of the same name that is not from
+this repo.
+
+In OpenCode only `audio-direction` shows in the skill list, so the other six cost no context until one is loaded
+(`opencode/autoinvoke: false`). Tools that do not know this key list all seven.
+
+## The tool
+
+`skills/audio-sources/scripts/audio.py` needs Python 3.10 or newer and nothing else, plus FFmpeg for measuring. Run it from your project
+folder with the full path to the script.
+
+```text
+audio.py search "wooden door creak" --max 5       find sounds: title, author, licence, length, source page
+audio.py fetch ID_OR_RESULT --into sounds/door    download one and record where it came from
+audio.py add FILE --title ... --license ...       record a file you got by hand, or one you edited
+audio.py measure sounds/door/*.wav                length, loudness, peak, silence, onsets, brightness
+audio.py page sounds --out audition.html          one page to listen: keep / change / drop, notes, copy the feedback
+audio.py credits sounds                           write CREDITS.md; fails when a file has no record
+```
+
+It searches Openverse without an account, the Internet Archive, and Freesound with your own free key. A licence shown by a search can be
+wrong: the source page decides. No sound files are in this repo.
+
+The skills find and direct; they do not synthesise. To make sounds or music, two optional helpers fit well:
+[sfx-skill](https://github.com/owoevan-dev/sfx-skill) and [music-skill](https://github.com/owoevan-dev/music-skill). Everything here works
+without them.
+
+## Numbers and sources
+
+Numbers marked `(?)`, "about" and "a habit" are habits of the trade or guesses, for orientation only. The others come from the pages in
+`SOURCES.md`. Site terms were read on 25 December 2026 and change; read them again before you ship. What is said about licences is
+practical care, not legal advice.
+
+Names of games, films and products describe sounds; nothing from them is included here.
+
+## Changing or adding a style
+
+- One page per style, at most 8 KB; a `SKILL.md` at most 5 KB. Same headings as its neighbours.
+- Say what it is made of, what to search for and what to leave out, what pulls it to a neighbour, what to measure and what to ask.
+- Name the page in `skills/audio-styles/SKILL.md`, and add the words people use for it to the table in `audio-direction`.
+- Leave "must" and "never" to safety, rights and accessibility.
+- Say when a number is a guess. Open the page behind a fact and add it to `SOURCES.md`.
+- Run `./install.ps1 -Check`.
+
+## Built with and thanks to
+
+`install.ps1` is adapted from art-style-skills, by the same author. Apart from that, no text, code or sound was copied from any of these.
+
+| Project | What we took from it | Its licence |
+|---|---|---|
+| [art-style-skills](https://github.com/NoxLoveYa/art-style-skills) | the philosophy, the shape of the pages, the installer | MIT |
+| [sfx-skill](https://github.com/owoevan-dev/sfx-skill) by owoevan-dev | optional helper for making effects; the idea of a listening page with keep / change / drop | MIT |
+| [music-skill](https://github.com/owoevan-dev/music-skill) by owoevan-dev | optional helper for making music; the same idea | MIT |
+| [vibe-motion/sound](https://github.com/vibe-motion/sound) | the idea to use what people who did hear a sound left behind: downloads, ratings, descriptions | none stated, so the idea only |
+| [sfxmint-mcp](https://github.com/sfxmint/sfxmint-mcp) | the idea that finding a file is not the same as accepting it by ear, and that its origin belongs beside it | CC0 |
+| [sfx-finder](https://github.com/thedomid/sfx-finder) by thedomid | the idea to look in your own library first, and to be honest about a weak match | MIT |
+| [freesound-skill](https://github.com/MaksPyn/freesound-skill) by MaksPyn | the reminder that the terms of an API and the licence of a sound are two things | MIT |
+
+The tool runs [FFmpeg](https://ffmpeg.org) (LGPL 2.1 or later, some parts GPL), which you install yourself. The two helpers stand on more
+good work: FSD50K, VCSL and VSCO 2 Community Edition by Versilian Studios, MuseScore's MS Basic, FluidSynth. `SOURCES.md` has their links
+and licences.
+
+Text and code: MIT, see `LICENSE`.

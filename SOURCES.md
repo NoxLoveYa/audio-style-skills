@@ -1,0 +1,111 @@
+# Sources
+
+Facts, dates and numbers come from the pages below, opened on 25 December 2026; the wording is ours. Everything not listed is common craft
+knowledge or a guess, and numbers of that kind carry `(?)`, "about" or "a habit". No sounds, texts or code from these sources are in this
+repo, except `install.ps1`, which is adapted from art-style-skills (same author, MIT).
+
+## Tools we point to
+
+Optional, not included, installed by you.
+
+| Project | Used for | Licence |
+|---|---|---|
+| sfx-skill, owoevan-dev: https://github.com/owoevan-dev/sfx-skill | making sound effects | MIT |
+| music-skill, owoevan-dev: https://github.com/owoevan-dev/music-skill | making instrumental music | MIT |
+| art-style-skills: https://github.com/NoxLoveYa/art-style-skills | the look that belongs to the sound | MIT |
+| FFmpeg: https://ffmpeg.org/legal.html | measuring and small edits | LGPL 2.1 or later, GPL with some optional parts |
+
+Data and tools behind the two helpers; we use none of them ourselves:
+
+| Project | Licence |
+|---|---|
+| FSD50K, Fonseca and others, Universitat Pompeu Fabra: https://zenodo.org/records/4060432 | the collection CC BY; every clip has its own: CC0, CC BY, CC BY-NC or Sampling+. For commercial use its authors ask to be contacted |
+| VCSL, Versilian Studios: https://github.com/sgossner/VCSL | CC0 |
+| VSCO 2 Community Edition, Versilian Studios: https://github.com/sgossner/VSCO-2-CE | CC0 |
+| MS Basic, MuseScore: https://github.com/musescore/MuseScore/tree/main/share/sound | MIT, by the licence file beside it, with its notices |
+| FluidSynth: https://github.com/FluidSynth/fluidsynth | LGPL 2.1 |
+
+## Ideas we learned from
+
+| Project | Idea | Licence |
+|---|---|---|
+| art-style-skills: https://github.com/NoxLoveYa/art-style-skills | pointers instead of rules, name it in one line, drift, the half-page for an unlisted style | MIT |
+| sfx-skill and music-skill, links above | a listening page with keep / change / drop | MIT |
+| vibe-motion/sound: https://github.com/vibe-motion/sound | lean on what people who heard a sound left behind | none stated: idea only |
+| sfxmint-mcp: https://github.com/sfxmint/sfxmint-mcp | finding is not accepting by ear; origin kept beside the file | CC0 |
+| sfx-finder, thedomid: https://github.com/thedomid/sfx-finder | own library first, then the web; honest about weak matches | MIT |
+| freesound-skill, MaksPyn: https://github.com/MaksPyn/freesound-skill | API terms and a sound's licence are two things | MIT |
+
+## Craft and style
+
+| Used in | Source | What for |
+|---|---|---|
+| `audio-direction` | Walter Murch on Transom: https://transom.org/2005/walter-murch/ | two and a half of a kind, about five layers in about five seconds, steps of one, two and three people |
+| `audio-direction`, `audio-film` | Wikipedia, Audio-to-video synchronization: https://en.wikipedia.org/wiki/Audio-to-video_synchronization (CC BY-SA 4.0), quoting ITU-R BT.1359-1 | 45 ms early, 125 ms late. We could not read the figures in the ITU paper itself. The same page names stricter advice for television: 15 ms early, 45 ms late |
+| `audio-direction` | Wikipedia, Foley: https://en.wikipedia.org/wiki/Foley_(sound_design) (CC BY-SA 4.0) | gloves for wings, padded coconut shells for hooves |
+| `audio-styles`: handmade, foley | A Sound Effect, Adrian Rhodes on Early Man: https://www.asoundeffect.com/early-man-sound/ | weight of the figures, bare feet, little cloth |
+| `audio-styles`: handmade | Wikipedia, Mickey Mousing: https://en.wikipedia.org/wiki/Mickey_Mousing (CC BY-SA 4.0) | the term |
+| `audio-styles`: horror | Akira Yamaoka, 2002: https://www.silenthillmemories.net/creators/interviews/2002.07.16_yamaoka_spelmusik_en.htm | why industrial, cold and rusty |
+| `audio-styles`: horror | Akira Yamaoka, Game Developer: https://www.gamedeveloper.com/business/heaven-s-night-an-interview-with-akira-yamaoka | two states of music |
+| `audio-styles`: horror | Wikipedia, Shepard tone: https://en.wikipedia.org/wiki/Shepard_tone (CC BY-SA 4.0) | its use in Dunkirk |
+| `audio-styles`: retro | GamesRadar / Retro Gamer, the making of Resident Evil: https://www.gamesradar.com/making-of-resident-evil-shinji-mikami-interview | the door scene |
+| `audio-styles`: retro | NESdev: https://www.nesdev.org/wiki/APU | NES channels |
+| `audio-styles`: retro | Pan Docs: https://gbdev.io/pandocs/Audio.html | Game Boy channels |
+| `audio-styles`: retro | Wikipedia, SID: https://en.wikipedia.org/wiki/MOS_Technology_6581 and YM2612: https://en.wikipedia.org/wiki/Yamaha_YM2612 (CC BY-SA 4.0) | Commodore 64 and Mega Drive voices |
+| `audio-styles`: retro | SNESdev: https://snes.nesdev.org/wiki/S-SMP and fullsnes: https://problemkaputt.de/fullsnes.htm | SNES memory, voices, rate, echo |
+| `audio-styles`: retro | psx-spx: https://psx-spx.consoledev.net/soundprocessingunitspu/ | PS1 voices, memory, rate, reverb. The seconds of sample time are our arithmetic from the block sizes |
+| `audio-styles`: sci-fi | Wikipedia, Ben Burtt: https://en.wikipedia.org/wiki/Ben_Burtt (CC BY-SA 4.0) | lightsaber and blaster |
+| `audio-styles`: trailer | Wikipedia, Braaam: https://en.wikipedia.org/wiki/BRAAAM (CC BY-SA 4.0) | the sound, its time, the disputed origin |
+| `audio-styles`: cosy | ModeAudio, lo-fi hip-hop essentials: https://modeaudio.com/magazine/lofi-hip-hop-5-production-essentials | 60-80 beats a minute, filter around 2 kHz, one guide's view |
+| `audio-styles`: cosy | Wikipedia, Lo-fi music: https://en.wikipedia.org/wiki/Lo-fi_music (CC BY-SA 4.0) | hiss, uneven playing, room noise |
+| `audio-game` | Game Developer, the score of Untitled Goose Game: https://www.gamedeveloper.com/audio/getting-goosey-with-debussy-creating-an-adaptive-score-for-i-untitled-goose-game-i- | short sections, two performances |
+| `audio-interface` | Apple, Designing Audio-Haptic Experiences, WWDC19: https://developer.apple.com/videos/play/wwdc2019/810/ | cause, harmony, use |
+
+## Loudness, platforms and engines
+
+| Used in | Source | What for |
+|---|---|---|
+| `audio-music` | Spotify: https://support.spotify.com/us/artists/article/loudness-normalization/ | -14 LUFS, true peak -1 and -2 |
+| `audio-film` | MeterPlugs: https://www.meterplugs.com/blog/2019/09/18/youtube-changes-loudness-reference-to-14-lufs.html and Production Advice: https://productionadvice.co.uk/stats-for-nerds/ | YouTube's -14 LUFS, only turned down. Measured by third parties; we found no figure from YouTube |
+| `audio-film` | Wikipedia, EBU R 128: https://en.wikipedia.org/wiki/EBU_R_128 (CC BY-SA 4.0) | -23 LUFS for television |
+| `audio-game` | Flux, loudness presets: https://doc.flux.audio/mira/Metering_Loudness.html | Sony's -24 and -18 LUFS, each within 2. Sony's own page was not opened; the -1 dBTP limit was seen in search results only |
+| `audio-film` | Apple, app previews: https://developer.apple.com/app-store/app-previews/ | 30 seconds, muted at first |
+| `audio-interface` | MDN, autoplay: https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Autoplay ; Chrome: https://developer.chrome.com/blog/autoplay ; WebKit: https://webkit.org/blog/6784/new-video-policies-for-ios/ | when a page may make sound |
+| `audio-interface` | MDN, decodeAudioData: https://developer.mozilla.org/en-US/docs/Web/API/BaseAudioContext/decodeAudioData | whole files only |
+| `audio-interface` | Apple, Human Interface Guidelines, playing audio: https://developer.apple.com/design/human-interface-guidelines/playing-audio | silent mode, varying repeated sounds |
+| `audio-game`, `audio-music` | web.dev, seamless playback: https://web.dev/articles/mse-seamless-playback | padding in MP3 |
+| `audio-interface`, `audio-film` | W3C, WCAG 2.2: https://www.w3.org/WAI/WCAG22/Understanding/audio-control.html , https://www.w3.org/WAI/WCAG22/Understanding/low-or-no-background-audio.html , https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded.html , https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html | 3 seconds, 20 dB, captions, status messages |
+| `audio-game` | Xbox Accessibility Guidelines: https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/105 and https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/103 | separate volumes, mono, more than one sense |
+| `audio-game` | Godot: https://docs.godotengine.org/en/stable/classes/class_audiostreamrandomizer.html and https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/importing_audio_samples.html | random takes, WAV and Ogg |
+| `audio-game` | Unity: https://docs.unity3d.com/6000.0/Documentation/Manual/AudioRandomContainer.html and Unreal: https://dev.epicgames.com/documentation/en-us/unreal-engine/audio-in-unreal-engine-5 | tools for random takes |
+| `audio-game` | Roblox: https://create.roblox.com/docs/audio/assets | file limits |
+
+## Sites, terms and licences
+
+| Used in | Source | What for |
+|---|---|---|
+| `audio-sources` | Creative Commons FAQ: https://creativecommons.org/faq/ ; BY-ND 4.0: https://creativecommons.org/licenses/by-nd/4.0/legalcode.en | music with moving pictures is an adaptation |
+| `audio-sources` | CC BY 4.0: https://creativecommons.org/licenses/by/4.0/deed.en ; CC0: https://creativecommons.org/publicdomain/zero/1.0/deed.en ; attribution: https://wiki.creativecommons.org/wiki/Recommended_practices_for_attribution | duties, limits, title / author / source / licence |
+| `audio-sources` | Openverse terms: https://docs.openverse.org/terms_of_service.html | licences are not verified. The daily limits come from the headers of its API replies |
+| `audio-sources` | Freesound: https://freesound.org/help/faq/ , https://freesound.org/help/tos_api/ , https://freesound.org/robots.txt | licences of the sounds, terms of the API, search pages closed to bots |
+| `audio-sources` | Sonniss licence 2.0 of 27 August 2026: https://sonniss.com/gdc-bundle-license/ | commercial use, no passing on, no AI training |
+| `audio-sources` | Kenney: https://kenney.nl/support | CC0 |
+| `audio-sources` | sfxmint: https://sfxmint.com/license | CC0 library, daily downloads, sounds made to order |
+| `audio-sources` | BBC Sound Effects: https://sound-effects.bbcrewind.co.uk/licensing | personal, educational and research use |
+| `audio-sources` | Pixabay: https://pixabay.com/service/license-summary/ | no resale alone, no trademarks |
+| `audio-sources` | Mixkit: https://mixkit.co/license/ | one licence per kind of item; the texts themselves were not read |
+| `audio-sources` | OpenGameArt: https://opengameart.org/content/faq | several licences |
+| `audio-sources` | Incompetech: https://incompetech.com/music/royalty-free/licenses/ | credit, or a paid licence |
+| `audio-sources` | Free Music Archive: https://freemusicarchive.org/License_Guide | the artist sets the licence |
+| `audio-sources` | Jamendo API: https://devportal.jamendo.com/api_terms_of_use | API free for non-commercial use |
+| `audio-sources` | YouTube Help: https://support.google.com/youtube/answer/3376882?hl=en and https://support.google.com/youtube/answer/6013276?hl=en | Audio Library credit; what a claim can do |
+
+## Not confirmed
+
+Left out of the pages, or marked there:
+
+- How much bass a phone speaker loses. Marked `(?)`.
+- A published loudness target for TikTok, Instagram or X.
+- The terms of ccMixter, Musopen, paid libraries and AI services: "not checked" in `sites.md`.
+- ZapSplat's page did not open for us; that it forbids automated access was read earlier by someone else on this project.
+- The search words on the style pages were chosen by experience. They were not tested against a site.
