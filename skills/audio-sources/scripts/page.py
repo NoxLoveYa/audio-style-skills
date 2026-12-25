@@ -54,27 +54,38 @@ def _sounds(arguments, ffprobe):
                "mime": MIME[extension], "duration": _duration(path, ffprobe)}
 
 
+def _facts(record):
+    """Author, licence and source of one recording."""
+    licence = clean(licenses.label(record.get("license"), record.get("license_url")))
+    facts = [f'<span>{_escape(clean(record.get("author")) or "unknown author")}</span>',
+             f'<span class="licence">{_escape(licence)}</span>']
+    link = clean(record.get("source_page"), 500)
+    if link.startswith(("http://", "https://")):
+        facts.append(f'<a href="{_escape(link)}" target="_blank" rel="noopener noreferrer">source</a>')
+    return facts
+
+
 def _card(number, sound):
     entry = sound["entry"]
     title = clean(entry.get("title")) or clean(sound["path"].stem)
-    facts = []
-    if entry:
-        facts.append(f'<span>{_escape(clean(entry.get("author")) or "unknown author")}</span>')
-        facts.append(f'<span class="licence">'
-                     f'{_escape(clean(licenses.label(entry.get("license"), entry.get("license_url"))))}</span>')
+    layers, origins = entry.get("made_from"), []
+    if layers:
+        facts = [f"<span>made from {len(layers)} sounds</span>"]
+        for layer in layers:
+            name = f'<span>{_escape(clean(layer.get("title")) or "untitled")}</span>'
+            origins.append(f'<p class="facts">{name}{"".join(_facts(layer))}</p>')
+    elif entry:
+        facts = _facts(entry)
     else:
-        facts.append('<span class="licence missing">no record: author and licence unknown</span>')
+        facts = ['<span class="licence missing">no record: author and licence unknown</span>']
     length = "" if sound["duration"] is None else seconds(sound["duration"])
     facts.append(f'<span class="length">{_escape(length)}</span>')
-    link = clean(entry.get("source_page"), 500)
-    if link.startswith(("http://", "https://")):
-        facts.append(f'<a href="{_escape(link)}" target="_blank" rel="noopener noreferrer">source</a>')
     data = base64.b64encode(sound["path"].read_bytes()).decode("ascii")
     name, file, group = _escape(title), _escape(clean(sound["file"], 400)), _escape(sound["group"])
     return f"""<article class="sound" tabindex="0" aria-labelledby="t{number}"
  data-file="{file}" data-title="{name}" data-group="{group}">
 <h3 id="t{number}">{name}</h3>
-<p class="facts">{"".join(facts)}</p>
+<p class="facts">{"".join(facts)}</p>{"".join(origins)}
 <p class="file">{file}</p>
 <audio preload="metadata" src="data:{sound['mime']};base64,{data}"></audio>
 <div class="transport">

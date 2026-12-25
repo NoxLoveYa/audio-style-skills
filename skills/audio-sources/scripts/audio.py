@@ -37,10 +37,11 @@ def _fetch(args):
 
 
 def _add(args):
-    entry, warning = fetch.add(args.file, args.title, args.author, args.url, args.license, args.license_url,
-                               args.changes, args.ffmpeg)
-    line = f"recorded {entry['file']}  {entry['license']}  \"{entry['title']}\" by {entry['author']}"
-    return {"record": entry, "warnings": [warning] if warning else []}, [line]
+    entry, warnings = fetch.add(args.file, args.title, args.author, args.url, args.license, args.license_url,
+                                args.changes, args.ffmpeg, args.originals)
+    lines = [f"recorded {entry['file']}  {one['license']}  \"{one['title']}\" by {one['author']}"
+             for one in entry.get("made_from") or [entry]]
+    return {"record": entry, "warnings": warnings}, lines
 
 
 def _measure(args):
@@ -102,8 +103,10 @@ def parser():
     sub.add_argument("--max-mb", type=float, default=fetch.DEFAULT_MAX_MB, help="size limit (default %(default)s)")
     sub.add_argument("--force", action="store_true", help="replace a file of the same name")
 
-    sub = command("add", _add, "record a file got by hand, or renew the record of an edited one")
+    sub = command("add", _add, "record a file got by hand or made from recorded ones, or renew an edited one's record")
     sub.add_argument("file", metavar="FILE")
+    sub.add_argument("--from", dest="originals", action="append", default=[], metavar="ORIGINAL",
+                     help="recorded file it was made from: takes its facts (needs --changes; repeat for a mix)")
     sub.add_argument("--title")
     sub.add_argument("--author")
     sub.add_argument("--url", help="the page it came from")

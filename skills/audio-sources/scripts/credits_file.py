@@ -24,6 +24,17 @@ def _link(url):
     return _markdown(url)
 
 
+def _facts(record, changes="Changes"):
+    """Title, author, licence, source and changes of one recording, as Markdown."""
+    code, url = record.get("license", ""), record.get("license_url", "")
+    licence = _markdown(licenses.label(code, url))
+    if str(url).startswith(("http://", "https://")):
+        licence += f" {_link(url)}"
+    return (f"\"{_markdown(record.get('title'))}\" by {_markdown(record.get('author'))}. "
+            f"Licence: {licence}. Source: {_link(record.get('source_page'))}. "
+            f"{changes}: {_markdown(record.get('changes') or 'none')}.")
+
+
 def _check(base):
     """The recorded sounds under a folder, and everything that keeps the credits from being true."""
     sounds = list(walk(base))
@@ -66,15 +77,16 @@ def write(folder=".", force=False):
     lines = [MARKER, "", "# Sound credits", ""]
     warnings = []
     for shown, entry in credited:
-        code, url = entry.get("license", ""), entry.get("license_url", "")
-        licence = _markdown(licenses.label(code, url))
-        if str(url).startswith(("http://", "https://")):
-            licence += f" {_link(url)}"
-        lines.append(f"- {_markdown(shown)}: \"{_markdown(entry.get('title'))}\" by {_markdown(entry.get('author'))}. "
-                     f"Licence: {licence}. Source: {_link(entry.get('source_page'))}. "
-                     f"Changes: {_markdown(entry.get('changes') or 'none')}.")
-        warning = licenses.warning(code)
-        if warning and warning not in warnings:
-            warnings.append(warning)
+        layers = entry.get("made_from")
+        if layers:
+            lines.append(f"- {_markdown(shown)}: made from {len(layers)} sounds. "
+                         f"Changes: {_markdown(entry.get('changes') or 'none')}.")
+            lines.extend(f"  - {_facts(layer, 'Changes before this')}" for layer in layers)
+        else:
+            lines.append(f"- {_markdown(shown)}: {_facts(entry)}")
+        for one in layers or [entry]:
+            warning = licenses.warning(one.get("license", ""))
+            if warning and warning not in warnings:
+                warnings.append(warning)
     target.write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
     return target, len(credited), warnings

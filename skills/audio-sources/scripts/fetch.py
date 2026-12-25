@@ -9,6 +9,7 @@ import cache
 import ffmpeg
 import licenses
 import net
+import origins
 import records
 from errors import AudioError
 from filetype import EXTENSIONS, sniff
@@ -89,8 +90,9 @@ def fetch(reference, into, max_mb=DEFAULT_MAX_MB, force=False, ffmpeg_path=None)
 
 
 def add(file, title=None, author=None, url=None, license_name=None, license_url=None, changes=None,
-        ffmpeg_path=None):
-    """A new record needs all five facts; for a recorded file, what is left out stays and the hash is renewed."""
+        ffmpeg_path=None, originals=()):
+    """A new record needs all five facts, or `originals` (--from) to take them from. For a recorded file, what is
+    left out stays and the hash is renewed. Returns the record and the licence warnings."""
     path = Path(file)
     if not path.is_file():
         raise AudioError(f"{file} is not a file.")
@@ -101,19 +103,44 @@ def add(file, title=None, author=None, url=None, license_name=None, license_url=
     old = records.find(records.load(folder), name) or {}
     given = {"title": title, "author": author, "source_page": url, "license": license_name,
              "license_url": license_url, "changes": changes}
-    entry = {**old, **{key: clean(value, 500) for key, value in given.items() if value is not None}}
+    given = {key: clean(value, 500) for key, value in given.items() if value is not None}
+    entry = {**old, **given}
+    if originals:
+        if given.get("changes", "") in ("", "none"):
+            raise AudioError("--from needs --changes: say what was done to make this file.")
+        sources = origins.read(originals)
+        if len(sources) == 1:
+            # One origin is written like any other record.
+            entry = {**old, **sources[0], **given, "changes": origins.joined(sources[0]["changes"], given["changes"])}
+            entry.pop("made_from", None)
+        else:
+            entry = {**old, "title": old.get("title") or path.stem, **given, "made_from": sources}
+            for key in records.FACTS[1:]:
+                entry.pop(key, None)
     options = {"title": "--title", "author": "--author", "source_page": "--url", "license": "--license",
                "license_url": "--license-url"}
-    missing = [option for key, option in options.items() if not entry.get(key)]
-    if missing:
-        raise AudioError(f"{name} has no record yet: also give {' '.join(missing)}.")
-    code = licenses.from_name(entry["license"])
-    by_url = licenses.from_url(entry["license_url"])
-    if by_url != licenses.UNKNOWN and by_url != code:
-        raise AudioError(f"--license {entry['license']} and --license-url ({by_url}) disagree. "
-                         "Read the source page and give the right one.")
-    if code != licenses.UNKNOWN:
-        entry["license"] = code
+    if entry.get("made_from"):
+        refused = [option for key, option in options.items() if key != "title" and key in given]
+        if refused:
+            raise AudioError(f"{name} is made from several sounds, each with its own facts: leave out "
+                             f"{' '.join(refused)}.")
+    else:
+        # With one origin the facts are as recorded there; only what is given here must not be empty.
+        missing = [option for key, option in options.items()
+                   if not entry.get(key) and (not originals or key in given)]
+        if missing:
+            raise AudioError(f"{name} has no record yet: also give {' '.join(missing)}.")
+        code = licenses.from_name(entry["license"])
+        by_url = licenses.from_url(entry["license_url"])
+        if by_url != licenses.UNKNOWN and by_url != code:
+            raise AudioError(f"--license {entry['license']} and --license-url ({by_url}) disagree. "
+                             "Read the source page and give the right one.")
+        if code != licenses.UNKNOWN:
+            entry["license"] = code
+        if originals:
+            origins.refuse_nd(originals[0], entry)
     entry.setdefault("changes", "none")
     entry.update(file=name, sha256=records.sha256(path))
-    return records.put(folder, entry), licenses.warning(code)
+    codes = [licenses.from_name(one.get("license")) for one in entry.get("made_from") or [entry]]
+    warnings = [warning for warning in dict.fromkeys(map(licenses.warning, codes)) if warning]
+    return records.put(folder, entry), warnings
