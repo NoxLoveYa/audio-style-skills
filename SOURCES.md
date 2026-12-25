@@ -112,8 +112,8 @@ Data and tools behind the two helpers; we use none of them ourselves:
 Left out of the pages, or marked there:
 
 - How much bass a given phone loses. 800 Hz is typical for speakers of that size; the 400 Hz in our check is our own, milder choice.
-- When a sound counts as covered by another, how different takes should be, and how the found clay and voice ideas sound. No person has
-  judged the clay yet.
+- When a sound counts as covered by another, how different takes should be, and how well the clay and voice ideas
+  carry over: one owner approved one finished film with them, and nobody compared them with other ways.
 - A published loudness target for TikTok, Instagram or X.
 - The terms of ccMixter, Musopen, paid libraries and AI services: "not checked" in `sites.md`.
 - ZapSplat's page did not open for us; that it forbids automated access was read earlier by someone else on this project.

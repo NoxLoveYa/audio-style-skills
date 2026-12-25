@@ -18,7 +18,7 @@ whistle, xylophone steps, boing. Ask before you use the second one; it is much l
 ## Material and source
 
 - **Clay:** a soft press, a damp squish, a pat, a sticky release. Keep it quiet; loud wet squelch is slime.
-- **Clay without a recording.** What one film used; no person has judged it yet, so offer it beside other ideas:
+- **Clay without a recording.** What one stop-motion trailer used; its owner approved the finished film, one case only:
   - a dull body around 235 Hz, with a few overtones that are not whole multiples, gone in about a tenth of a second `(?)`;
   - a soft low push under it, for the weight;
   - pink noise below 1.5 kHz for some 45 ms: the surface giving way;
@@ -44,6 +44,7 @@ whistle, xylophone steps, boing. Ask before you use the second one; it is much l
 - **One syllable per movement.** It takes its moment, length and strength from the movement. A held pose is silent, or breathes.
 - The melody is that of a sentence: up for a question, down for "done", flat and short for "no".
 - Few vowels, two or three for each figure `(?)`, so that people know it again.
+- In the same trailer clay bars spoke this way, one made syllable per movement, and the owner approved that too.
 - Material before mouth `(?)`: first what the figure is made of, small and dry like its steps, then the voice in it.
 - Aardman's way with actors: say the line, then the same without the words. The film's storyboards ran with a rough track of grunts and
   squeaks first, and the voices were refined later. An exhale in the right place can be enough.
