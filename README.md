@@ -42,8 +42,20 @@ cd audio-style-skills
 Copying the folders inside `skills/` by hand works just as well. The installer never replaces a skill of the same name that is not from
 this repo.
 
-In OpenCode only `audio-direction` shows in the skill list, so the other six cost no context until one is loaded
-(`opencode/autoinvoke: false`). Tools that do not know this key list all seven.
+### Make sure it loads
+
+In OpenCode only `audio-direction` shows in the skill list. It names the other six, which stay hidden (`opencode/autoinvoke: false`) and
+cost no context until one is loaded. Tools that do not know this key list them all.
+
+So everything depends on `audio-direction` being loaded, and an agent that is busy with code may not notice that a volume setting or a
+list of sounds to find is sound work. Its description says so, and a rule in your global `AGENTS.md` (OpenCode) or `CLAUDE.md` (Claude
+Code) says it again in every session:
+
+```markdown
+- Before you make, choose or judge a sound or music (effects, ambience, voices, a track, a mix), load the `audio-direction` skill, then only the
+  skills it names. This also holds when the sound is a small part of a coding task. A pure repair or a small edit to an approved sound does not
+  need it.
+```
 
 ## The tool
 
