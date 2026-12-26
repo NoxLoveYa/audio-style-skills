@@ -1,6 +1,6 @@
 ---
 name: audio-direction
-description: "Start here when the sound of something matters: sound effects, music, ambience or silence for a launch film, trailer, game, app or website, or a request like 'make it sound like X'. Helps read the request, name the sound, choose between finding, making, combining and leaving silence, mix styles, and check the match without hearing it. Routes to style pages (retro, foley, handmade, horror, sci-fi, magic, cosy, trailer, modern), film, game, interface, music and sources."
+description: "Load this before you make, choose or judge any sound or music, even as a small part of a coding task: sound effects, music, ambience, voices or silence for a game, app, website, film or trailer, volume and pitch settings, a list of sounds to find, or 'make it sound like X'. Start here, before `sound-effects` or `music-production`: it helps read the request, name the sound, choose between finding, making, combining and leaving silence, and check the match without hearing it, and names the hidden skills to load next (styles, film, game, interface, music, sources). Not for a pure repair."
 metadata:
   audio-style-skills: true
 ---
