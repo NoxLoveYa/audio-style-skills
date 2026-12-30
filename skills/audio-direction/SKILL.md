@@ -1,17 +1,21 @@
 ---
 name: audio-direction
-description: "Load this before you make, choose or judge any sound or music, even as a small part of a coding task: sound effects, music, ambience, voices or silence for a game, app, website, film or trailer, volume and pitch settings, a list of sounds to find, or 'make it sound like X'. Start here, before `sound-effects` or `music-production`: it helps read the request, name the sound, choose between finding, making, combining and leaving silence, and check the match without hearing it, and names the hidden skills to load next (styles, film, game, interface, music, sources). Not for a pure repair."
+description: "Load before sound-effects or music-production and before making, choosing or judging audio, even within a coding task. Covers voice lines, narration, SFX, ambience, music, silence, levels, pitch, sourcing and 'make it sound like X' for games, apps, websites and films. Also load for audio generation capabilities, Codex CLI Sound, project defaults and task overrides. Skip pure repairs."
 metadata:
   audio-style-skills: true
 ---
 
 # Audio direction
 
-**You cannot hear.** Say so once. Report titles, descriptions, measurements and pictures of the sound as what they are, and never write
-that something sounds good. A person listens and decides.
+If you can't hear, say so once. Report measurements as measurements. A person listens and decides.
 
-**Nothing here is a rule.** Order of say: the person's words, their references, the project's approved work, the style page, then your own
-taste.
+## Before generating audio
+
+Read `references/generation.md` first. A named route overrides the project default for this task only.
+Otherwise use the saved choice or ask once before generating: Codex CLI with OpenAI Sound, local tools, or ask each time.
+For capability questions check Sound even if this chat has no audio tool. Skip the preference question for advice and edits.
+
+For style, follow the person's words, their references, the project's approved work, the style page, then your own taste.
 
 ## A short way of working
 
@@ -58,7 +62,7 @@ Words that fit several sounds:
 - **"Satisfying"**: usually a crisp start, a little weight and a short end, on time.
 - **"Premium"**: usually fewer, softer, shorter sounds; sometimes real materials.
 
-If a wrong guess wastes real work, ask once with two examples. Otherwise choose, and say so in one line.
+For uncertain style choices, ask with two examples if a wrong guess costs real work.
 
 Not listed? Any direction is possible: write the half-page in `references/fundamentals.md`.
 
@@ -71,12 +75,12 @@ Not listed? Any direction is possible: write the half-page in `references/fundam
 | **Combine** | nothing fits whole: a real start with a made body, or one recording for weight and one for detail |
 | **Silence** | the picture already says it, it would repeat all day, or the next moment should land |
 
-Finding: `audio-sources`. Making: two optional helpers, not included: `sound-effects` (https://github.com/owoevan-dev/sfx-skill) and
-`music-production` (https://github.com/owoevan-dev/music-skill). Without them: search, trim and layer, or hand over a clear brief.
+Finding: `audio-sources`. Making: Sound for speech, effects, ambience and instrumental cues, or local `sound-effects` and
+`music-production` for editable layers and scores. Follow the choice above.
 
 ## Mixing styles
 
 Give each style a **job**: effects from one, music from another, room from a third. Then join them with one room, one key and one level of
 polish. Two styles doing the same job sound like an accident.
 
-`art-direction` (https://github.com/NoxLoveYa/art-style-skills) does the same for the look. Good company, not required.
+`art-direction` does the same for the look.

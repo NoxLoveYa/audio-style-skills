@@ -50,6 +50,8 @@ not confirmed".
 
 ## Making it
 
+- OpenAI Sound via the Codex CLI can generate speech, effects, ambience and instrumental music. Check access and the
+  project choice in `audio-direction/references/generation.md`.
 - `sound-effects` (https://github.com/owoevan-dev/sfx-skill) and `music-production` (https://github.com/owoevan-dev/music-skill), both MIT
   and optional.
 - Instruments to play with: VCSL (https://github.com/sgossner/VCSL) and VSCO 2 Community Edition (https://github.com/sgossner/VSCO-2-CE),

@@ -74,9 +74,19 @@ audio.py credits sounds                           write CREDITS.md; fails when a
 It searches Openverse without an account, the Internet Archive, and Freesound with your own free key. A licence shown by a search can be
 wrong: the source page decides. No sound files are in this repo.
 
-The skills find and direct; they do not synthesise. To make sounds or music, two optional helpers fit well:
-[sfx-skill](https://github.com/owoevan-dev/sfx-skill) and [music-skill](https://github.com/owoevan-dev/music-skill). Everything here works
-without them.
+## Choosing how to generate audio
+
+The first time you request new audio without naming a method, the agent asks which to use for this project:
+
+- **Codex Sound** uses your signed-in Codex CLI and OpenAI's Sound plugin for voice lines, effects, ambience and instrumental music.
+  It sends the brief online and uses your plan.
+- **Local tools** include [sfx-skill](https://github.com/owoevan-dev/sfx-skill) for editable effects and wordless voices
+  and [music-skill](https://github.com/owoevan-dev/music-skill) for editable scores. Spoken dialogue needs a separate voice source.
+- **Ask each time** leaves the choice to you on each new job.
+
+"Use Codex for this line" works once. "Use local tools by default for this project" sticks. The agent stores the choice
+in local Git config (`audio.route`) or `.audio-route` for a folder outside Git.
+See [generation and setup](skills/audio-direction/references/generation.md).
 
 ## Numbers and sources
 

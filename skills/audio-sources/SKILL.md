@@ -18,6 +18,9 @@ Pointers, except for rights: there, **unclear means leave it out or ask**.
 
 ## Order of looking
 
+For new voices, effects, ambience or music, resolve the project choice in `audio-direction/references/generation.md`
+before generating. Use the list below when looking for existing material.
+
 1. The project's own files and the person's libraries. Ask; many own a pack they forgot.
 2. CC0 packs, for a set from one hand.
 3. Search by sound, for the few that matter.

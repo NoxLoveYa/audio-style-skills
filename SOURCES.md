@@ -11,6 +11,7 @@ Optional, not included, installed by you.
 
 | Project | Used for | Licence |
 |---|---|---|
+| [OpenAI Sound](https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex) | scripted speech, effects, ambience and instrumental music via Codex (checked 26 December 2026) | OpenAI service terms |
 | sfx-skill, owoevan-dev: https://github.com/owoevan-dev/sfx-skill | making sound effects | MIT |
 | music-skill, owoevan-dev: https://github.com/owoevan-dev/music-skill | making instrumental music | MIT |
 | art-style-skills: https://github.com/NoxLoveYa/art-style-skills | the look that belongs to the sound | MIT |

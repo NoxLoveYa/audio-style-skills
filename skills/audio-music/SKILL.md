@@ -85,7 +85,8 @@ Cutting is a change to the work: the licence has to allow it.
 | check licence, credit, copyright claims | needs a clear brief and rounds of listening |
 
 - **Combine:** a found track, with your own hit, motif or ending in its key.
-- `music-production` (optional, https://github.com/owoevan-dev/music-skill) composes instrumental music as notes that can be changed.
+- For new music, follow `audio-direction/references/generation.md`: Sound via Codex for an instrumental recording,
+  `music-production` for editable scores and MIDI.
 - Commissioning a person: agree in writing on uses, term, places, credit and separate stems.
 - Ask for stems wherever they exist: thinning beats lowering.
 - Songs people know need licences for composition **and** recording. Plan for no.
