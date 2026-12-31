@@ -24,7 +24,7 @@ From 17 Che and 21 Nettspend beats of one producer. Drums and 808: `references/d
 
 ## Start here
 
-For what the person left open. Their word replaces any line; the others stay.
+For what the person left open. Their word replaces a line and what hangs on it; the rest stays.
 
 | Choice | Recommended | Also fits |
 |---|---|---|
@@ -34,6 +34,7 @@ For what the person left open. Their word replaces any line; the others stay.
 | Main part | a high pluck in three layers | an arpeggio, half a bar long |
 | Hook | a chopped voice (Nettspend side) | a one-bar lead (Che side) |
 | Under all | one very quiet held note | nothing |
+| Kick | none, the 808 is the kick | on every beat, drums from `electro-rap.md`; the 808 then ducks |
 | Drums | clap on beat 3, thin snare on step 3, sixteenth hats | without the extra snare; a hat loop |
 | 808 | 20 steps, then 12, no gaps | a new note on steps 1, 7, 13 |
 | Treated layer | one part reversed or 2 semitones down | grains, stutter |

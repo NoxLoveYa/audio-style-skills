@@ -13,7 +13,8 @@ Artists' names are search words here. Turn them into traits before you write a p
 
 ## Which one
 
-**First: does the kick hit every beat?** Yes: the electro row. No: go on.
+**A track to name: does the kick hit every beat?** Yes: the electro row. No: go on. When the person **asks** for one of these styles with such a
+kick, stay on the page of the style they named and borrow only the drums.
 
 | Style, search words | Reads as | Give-away | Load |
 |---|---|---|---|
@@ -30,7 +31,8 @@ chords and singing), **jerk** (staggered, doubled snares that stumble), **hyperp
 
 A tag such as "X type beat" names a person's current taste. Look at two recent tracks: many mix two rows.
 
-Each page opens with **Start here**: recommendations for what the person left open. Their word replaces a line, the rest stays.
+Each page opens with **Start here**: recommendations for what the person left open. Their word replaces a line
+and what hangs on it, the rest stays.
 
 **Where it comes from:** about 200 beat breakdowns by **one** producer, 2025-2026. "12 of 14" means of the beats that could be read. Some of
 it may be a habit of theirs, not of the style.

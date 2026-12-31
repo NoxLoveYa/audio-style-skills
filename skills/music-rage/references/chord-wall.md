@@ -19,7 +19,7 @@ From 18 beats of one producer. Drums and 808: `references/drums-and-808.md`.
 
 ## Start here
 
-For what the person left open. Their word replaces any line; the others stay.
+For what the person left open. Their word replaces a line and what hangs on it; the rest stays.
 
 | Choice | Recommended | Also fits |
 |---|---|---|
@@ -30,7 +30,8 @@ For what the person left open. Their word replaces any line; the others stay.
 | Copied to | piano, pad and two synths | pluck, strings, organ |
 | Leads | two, each with its own gaps | three; one long held note |
 | End of the loop | a fast run over several octaves | a hole in the 808 |
-| Drums | clap on beat 3, sixteenth hats, triangle | a kick on every beat turns it into dance music |
+| Kick | none, the 808 is the kick | on every beat, drums from `electro-rap.md`; the 808 then ducks |
+| Drums | clap on beat 3
 | 808 | about 31-46 Hz, long, on the roots, no slides | two samples in turn |
 
 ## Build it

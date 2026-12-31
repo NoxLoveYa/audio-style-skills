@@ -33,7 +33,7 @@ Each style has one short page. For sound: touchstones, at a glance, material, en
 music: touchstones, at a glance, **start here**, how it is built, a prompt, drift, use, check.
 
 **Start here** is a table of recommendations for everything you did not decide: tempo, key, chords, drums, bass, sound. Say what you want
-different and only that line changes, also when it leaves the style.
+different and only that line changes, with what hangs on it, also when it leaves the style.
 
 ## Install
 

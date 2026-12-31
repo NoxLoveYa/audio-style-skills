@@ -19,7 +19,7 @@ From 15 beats of one producer. Drums and 808: `references/drums-and-808.md`.
 
 ## Start here
 
-For what the person left open. Their word replaces any line; the others stay.
+For what the person left open. Their word replaces a line and what hangs on it; the rest stays.
 
 | Choice | Recommended | Also fits |
 |---|---|---|
@@ -29,6 +29,7 @@ For what the person left open. Their word replaces any line; the others stay.
 | Their rhythm | 1-2 a bar, the change off the bar line | struck in eighths or quarters |
 | Main part | a high arpeggio made from the chords | a short pluck cell |
 | Second hook | the melody rendered, 3 semitones down, sliced | a chopped voice |
+| Kick | none, the 808 is the kick | on every beat, drums from `electro-rap.md`; the 808 then ducks |
 | Drums | clap on beat 3, sixteenth hats, a second snare around the bar line | eighth hats |
 | 808 | long, on the roots, clean enough to hear the note | dirtier, towards bright rage |
 | Sound | airy, bright, some haze | grains an octave up, 20-40 % |

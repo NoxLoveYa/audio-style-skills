@@ -20,17 +20,18 @@ From about 50 beats of one producer. Drums and 808: `references/drums-and-808.md
 
 ## Start here
 
-For what the person left open. Their word replaces any line; the others stay.
+For what the person left open. Their word replaces a line and what hangs on it; the rest stays.
 
 | Choice | Recommended | Also fits |
 |---|---|---|
 | Tempo | 150 | 135-160; about 140 for the Carti side |
-| Key | minor with a flat second (Phrygian) | plain natural minor |
+| Key | minor with a flat second (Phrygian) | plain natural minor. Major: the rub goes, in the hook and the 808 too |
 | Harmony | one held root, no progression | two or three slabs that swap |
 | The rub | flat second against the root | flat sixth against the fifth |
 | Hook | three notes in equal eighths, the same bar repeated | long slabs |
 | Stacked in | three octaves, two sounds | two to five octaves |
 | Lead | three long notes, a run at the end | none |
+| Kick | none, the 808 is the kick | on every beat, drums from `electro-rap.md`; the 808 then ducks |
 | Drums | clap on beat 3, gallop hats, a second snare | straight sixteenths |
 | 808 | root and half step, changing off the bar line | root and octave; two samples in turn |
 | Sound | buzzy, gated, distorted | metal guitar, chant, bell as the odd one |

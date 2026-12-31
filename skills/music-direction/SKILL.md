@@ -22,7 +22,7 @@ Small jobs need one or two of these.
 2. **A link or a file?** Take it apart before you name anything: `references/taking-a-track-apart.md`. The title often says the style.
 3. **Name it** in one line: style, tempo, key or mood, the two sounds that carry it, one thing it is not. "Bright rage, 150, G major,
    struck synth chords over a crushed 808, not dark trap."
-4. **Load** one style page, and only the sounds you need.
+4. **Load** one style page, a second only to borrow a part, and the sounds you need.
 5. **Decide six things** before the first note: job, tempo and groove, harmony, lead idea, sounds, space and loudness.
    `references/fundamentals.md`
 6. **Pick the way to make it**: `references/ways-to-make-it.md`. Resolve the project's choice first.
@@ -33,8 +33,9 @@ Small jobs need one or two of these.
 
 The style pages in `music-rage` have a **Start here** table. Use it for what the person left open, and say in one line what you took.
 
-Their word replaces **that line**; the others stay. Do it even when it leaves the style, and name what shifts: "a kick on every beat makes
-it dance music". It holds for this piece. "Always" or "for this game" goes into the project's own notes, not in here.
+Their word replaces **that line and what hangs on it** (a happy key also ends the dark half step); the rest stays. Do it even when it leaves
+the style or the project's music, and name once what shifts. It holds for this piece. "Always": write it in the project's own notes, say
+where, and leave finished tracks alone.
 
 ## Find the style
 

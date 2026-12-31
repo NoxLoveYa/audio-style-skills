@@ -23,6 +23,7 @@ some dirt. It plays the root notes and is kick and bass in one.
 4. **One note at a time.** Let each note cut the last one, or two low tails blur.
 5. **Tune it.** Find the sample's note and tell the sampler. An 808 out of tune with the chords makes the whole beat sound wrong.
 6. Slides: overlap two notes with glide on, at the end of a phrase, not on every note. In rage they are rare; drill lives from them.
+   In FL Studio the slide notes of the piano roll work only in its own instruments, such as the Sampler, not in VST ones.
 
 ## A distorted 808 with growl
 
@@ -51,12 +52,16 @@ sine. If the sine is gone after distortion, split: distort a copy with the lows 
   `drums-and-808.md`.
 - Two 808 samples that take turns, one a bar or one a section, keep a short loop alive.
 - In the high octave for one note, as a fill.
-- Range: mostly 31-55 Hz in rage beats we measured, a little higher elsewhere `(?)`. A song in E or F sits well; in C you choose between very low and rather high.
+- Range: mostly 31-55 Hz in rage beats we measured, a little higher elsewhere `(?)`. A song in E or F
+  sits well; in C you choose between very low and rather high.
 
 ## With a kick
 
 One of the two owns the start. Either the 808 has its own click and there is no kick, or the kick plays and the 808 dips for 50-100 ms
 `(?)` (sidechain). Both at full level cancel out or clip.
+
+In FL Studio: select the kick's mixer track, right-click the send switch on the 808's track, "Sidechain to this track". On the 808's track, Fruity
+Limiter in COMP mode with that input as sidechain; lower the threshold until it ducks, short release.
 
 ## Goes wrong
 

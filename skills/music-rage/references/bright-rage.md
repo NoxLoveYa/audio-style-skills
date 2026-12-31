@@ -22,7 +22,7 @@ From 14 beats of one producer. Drums and 808: `references/drums-and-808.md`.
 
 ## Start here
 
-For what the person left open. Their word replaces any line; the others stay.
+For what the person left open. Their word replaces a line and what hangs on it; the rest stays.
 
 | Choice | Recommended | Also fits |
 |---|---|---|
@@ -33,8 +33,9 @@ For what the person left open. Their word replaces any line; the others stay.
 | Copied to | three sounds: body, edge, sparkle | two |
 | Arpeggio | sixteenths, very high, quiet | the same bar under every chord |
 | Leads | two, one bar each, in turn | one, or a crushed voice instead |
+| Kick | none, the 808 is the kick | on every beat, drums from `electro-rap.md`; the 808 then ducks |
 | Drums | clap on beat 3, eighth hats with doubles, a second snare | straight sixteenths |
-| 808 | long, clipped, no kick | a short fall in pitch at the start |
+| 808 | long, clipped | a short fall in pitch at the start |
 | Loudness | clipped, small holes in the whole mix | cleaner for a game loop |
 
 ## The parts

@@ -18,7 +18,7 @@ From **4 beats** of one producer: examples, not a survey. The family's base (no 
 
 ## Start here
 
-For what the person left open. Their word replaces any line; the others stay.
+For what the person left open. Their word replaces a line and what hangs on it; the rest stays.
 
 | Choice | Recommended | Also fits |
 |---|---|---|

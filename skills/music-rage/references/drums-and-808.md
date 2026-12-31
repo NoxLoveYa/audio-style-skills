@@ -80,6 +80,7 @@ off grid     x--- ---- ---- x--- | ---- x--- --x- ----     12, 8, 6 and 6 steps
 |---|---|
 | sounds like ordinary trap | a kick under the 808, triplet hats all the time, no second snare |
 | stiff | 808 changes on every bar line |
+| kick and 808 fight | they want both: the 808 ducks at each kick, `music-sounds`, its `bass-and-808.md` |
 | crowded low end | bass synth, kick and 808 all at full weight; one leads, cut the lows of the others |
 | no drop feeling | nothing ever stops |
 
