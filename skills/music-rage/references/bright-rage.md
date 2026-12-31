@@ -20,8 +20,24 @@ From 14 beats of one producer. Drums and 808: `references/drums-and-808.md`.
 - A **fast arpeggio** in 12 of 14. Two or three small leads in 10.
 - The same roll on two or more sounds in at least 8.
 
-## The parts
+## Start here
 
+For what the person left open. Their word replaces any line; the others stay.
+
+| Choice | Recommended | Also fits |
+|---|---|---|
+| Tempo | 152 | 132-160 |
+| Key | major | minor; it stays bright through sound and register |
+| Chords | two with sevenths or ninths, a bar or two each | three or four; one held note |
+| Their pulse | eighths, then a gap | the other three below |
+| Copied to | three sounds: body, edge, sparkle | two |
+| Arpeggio | sixteenths, very high, quiet | the same bar under every chord |
+| Leads | two, one bar each, in turn | one, or a crushed voice instead |
+| Drums | clap on beat 3, eighth hats with doubles, a second snare | straight sixteenths |
+| 808 | long, clipped, no kick | a short fall in pitch at the start |
+| Loudness | clipped, small holes in the whole mix | cleaner for a game loop |
+
+## The parts
 | Part | What it does |
 |---|---|
 | Chords, 2-3 sounds | one roll, from under middle C to two octaves over it; the top note moves and becomes a tune |

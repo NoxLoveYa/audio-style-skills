@@ -66,7 +66,8 @@ people treat with an equaliser is a part that is too loud or should not be there
 2. Write: **touchstones; at a glance**, four lines; tempo and groove; harmony; lead; sounds; space and loudness; form; **drift**, what
    turns it into a neighbour; what to measure; what to ask.
 3. For each line: seen, measured, read (where), or guess.
-4. Test it with eight bars and let a person who knows the style say what is wrong.
+4. Turn it into a **start here** table like the style pages have: choice, recommended, also fits. The person can then change one line.
+5. Test it with eight bars and let a person who knows the style say what is wrong.
 
 An example, "clockwork bossa":
 

@@ -27,9 +27,13 @@ and points to the one or two others that matter.
 | `audio-sources` | sites, licences, credits, searching without ears, and the tool |
 | `music-direction` | naming a style, what every piece is made of, taking a track or a tutorial apart without ears, ways to make music, checking the match |
 | `music-sounds` | building the parts in any style: 808 and bass, leads that sing, chords and plucks, drums, pitched and crushed voices, chopping and reversing your own parts, what working synth patches share |
-| `music-rage` | the first style family, counted over about 200 beat breakdowns: bright, dark and crowded rage, chord walls and cloud beats, UK underground and club, with drum and 808 grids |
+| `music-rage` | the first style family, counted over about 200 beat breakdowns: bright, dark and crowded rage, chord wall, cloud, UK underground, electro and dance rap, with drum and 808 grids |
 
-Each style has one short page: touchstones, at a glance, material, envelope and space, pitch and music, silence, use, drift, check.
+Each style has one short page. For sound: touchstones, at a glance, material, envelope and space, pitch and music, silence, use, drift, check. For
+music: touchstones, at a glance, **start here**, how it is built, a prompt, drift, use, check.
+
+**Start here** is a table of recommendations for everything you did not decide: tempo, key, chords, drums, bass, sound. Say what you want
+different and only that line changes, also when it leaves the style.
 
 ## Install
 
@@ -48,8 +52,8 @@ this repo.
 
 ### Make sure it loads
 
-In OpenCode only `audio-direction` and `music-direction` show in the skill list. They name the other eight, which stay hidden (`opencode/autoinvoke: false`) and
-cost no context until one is loaded. Tools that do not know this key list them all.
+In OpenCode only `audio-direction` and `music-direction` show in the skill list. They name the other eight, which stay hidden
+(`opencode/autoinvoke: false`) and cost no context until one is loaded. Tools that do not know this key list them all.
 
 So everything depends on one of the two being loaded, and an agent that is busy with code may not notice that a volume setting or a
 list of sounds to find is sound work. Its description says so, and a rule in your global `AGENTS.md` (OpenCode) or `CLAUDE.md` (Claude
@@ -57,8 +61,8 @@ Code) says it again in every session:
 
 ```markdown
 - Before you make, choose or judge a sound (effects, ambience, voices, a mix), load the `audio-direction` skill; for music itself (a style, a
-  beat, a track, one of its sounds) load `music-direction`. Then only the skills they name. This also holds when the sound is a small part of a coding task. A pure repair or a small edit to an approved sound does not
-  need it.
+  beat, a track, one of its sounds) load `music-direction`. Then only the skills they name. This also holds when the sound is a small part of a
+  coding task. A pure repair or a small edit to an approved sound does not need it.
 ```
 
 ## The tool
@@ -112,8 +116,10 @@ Names of games, films and products describe sounds; nothing from them is include
 - One page per style, at most 8 KB; a `SKILL.md` at most 5 KB. Same headings as its neighbours.
 - Say what it is made of, what to search for and what to leave out, what pulls it to a neighbour, what to measure and what to ask.
 - Name the page in `skills/audio-styles/SKILL.md`, and add the words people use for it to the table in `audio-direction`.
-- A style of music gets a page in its family's skill (`music-rage` is the pattern), its words in the table of `music-direction`. A sound that
-  several styles use goes into `music-sounds`. What music-skill already explains is linked, not repeated.
+- Generic first: what holds for all music goes into `music-direction`, a sound that several styles use into `music-sounds`, what a family
+  shares into its `SKILL.md`. Only the rest belongs on a style page. What music-skill already explains is linked, not repeated.
+- A style of music gets one page in its family's skill (`music-rage` is the pattern), with a **start here** table: choice, recommended, also
+  fits. Say how many tracks it was read from. Its words go into the table of `music-direction`.
 - Leave "must" and "never" to safety, rights and accessibility.
 - Say when a number is a guess. Open the page behind a fact and add it to `SOURCES.md`.
 - Run `./install.ps1 -Check`.

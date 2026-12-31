@@ -20,10 +20,26 @@ From 17 Che and 21 Nettspend beats of one producer. Drums and 808: `references/d
 | Leads | one-bar cell with small changes | sparse, often very high, 2-4 notes with gaps |
 | Voice | rare | **chopped voice or sample in 10 of 21** |
 | Snare | clap on beat 3, two samples | clap on beat 3 **and a snare on step 3**, just after the bar line: 11 of 15 |
-| 808 | mostly steps 1, 5, 7, 11, 13 | often 20 steps, then 12 (5 of 11); never a gap |
+| 808 | mostly steps 1, 5, 7, 11, 13 | often 20 steps, then 12 (5 of 11); no gaps |
+
+## Start here
+
+For what the person left open. Their word replaces any line; the others stay.
+
+| Choice | Recommended | Also fits |
+|---|---|---|
+| Tempo | 150 | 138-164 |
+| Key | major or without a clear third | minor |
+| Chords | two hollow ones, held, quiet | sevenths, inversions |
+| Main part | a high pluck in three layers | an arpeggio, half a bar long |
+| Hook | a chopped voice (Nettspend side) | a one-bar lead (Che side) |
+| Under all | one very quiet held note | nothing |
+| Drums | clap on beat 3, thin snare on step 3, sixteenth hats | without the extra snare; a hat loop |
+| 808 | 20 steps, then 12, no gaps | a new note on steps 1, 7, 13 |
+| Treated layer | one part reversed or 2 semitones down | grains, stutter |
+| Loudness | clipped, two of the layers barely audible | cleaner for a game loop |
 
 ## Pluck in three layers
-
 Several of the newer Che beats build one pluck like a small band:
 
 1. **Low:** a line that moves.
@@ -65,7 +81,7 @@ Take one the person may use: `music-sounds`, its `resampling.md` and `voices.md`
 ## Drift
 
 - One riff on a held root, half steps: dark rage.
-- Ninth chords on piano, one a beat: chord wall.
+- Ninth chords on piano, one a beat: `chord-wall.md`.
 - Snares doubled and moved all over the bar: jerk.
 - No holes and every layer loud: a headache. Two of the six layers should be nearly inaudible.
 

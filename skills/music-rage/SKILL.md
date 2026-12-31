@@ -8,30 +8,32 @@ metadata:
 
 # Rage and its neighbours
 
-Pointers, not rules. These scenes move every few months: a track from this season beats this page. Artists' names are search words here. Turn
-them into traits before you write a prompt or a brief.
-
-**Where it comes from:** about 200 beat breakdowns by **one** producer, 2025-2026. "12 of 14" means of the beats that could be read. It may
-be a habit of theirs, not of the style. Plugg, jerk and hyperpop are not from these breakdowns.
-
-## First: does the kick hit every beat?
-
-Yes: dance music with this scene's sounds, `references/uk-and-club.md`. No: go on.
+Pointers, not rules. The request and the track they showed win. These scenes move every few months: a track from this season beats this page.
+Artists' names are search words here. Turn them into traits before you write a prompt or a brief.
 
 ## Which one
 
+**First: does the kick hit every beat?** Yes: the electro row. No: go on.
+
 | Style, search words | Reads as | Give-away | Load |
 |---|---|---|---|
-| **Bright rage**: Prettifun, Lucy Bedroque, Bleood | sugary, a video game on fire | sevenths struck in a pulse, a very high arpeggio, 4-7 parts | `references/bright-rage.md` |
-| **Dark rage**: OsamaSon, Ken Carson, Playboi Carti, Yeat | a siren over an earthquake | minor, one half step that rubs, the same shape stacked over octaves | `references/dark-rage.md` |
+| **Bright rage**: Prettifun, Lucy Bedroque, Bleood | sugary, a video game on fire | sevenths struck in a pulse, a very high arpeggio | `references/bright-rage.md` |
+| **Dark rage**: OsamaSon, Ken Carson, Carti, Yeat | a siren over an earthquake | minor, one half step that rubs, one shape stacked over octaves | `references/dark-rage.md` |
 | **Crowded rage**: Che, Nettspend | bright, high, chopped | layered plucks, hollow chords, a cut-up voice | `references/crowded-rage.md` |
-| **Chord wall**: SLAYR; **cloud**: Misogi, Ginseng | pretty, dense, dreamy | one rich chord roll copied to many sounds, small leads taking turns | `references/chord-wall.md` |
-| **UK underground**: EsDeeKid, Fakemink, Fimiguerrero; **electro**: 2hollis | empty and nervous; or a club | a lopsided snare over long notes; or a kick on every beat | `references/uk-and-club.md` |
-| **Plugg**, **pluggnb** | dreamy, lazy; in love | clean deep 808, bells and pads, claps on 2 and 4, few hats, holes; plus R&B chords and singing | here |
-| **Jerk** | fidgety | staggered, doubled snares that stumble | here |
-| **Hyperpop, digicore** | pop turned up too far | high tuned voices, brash saws, glitches; needs a song, not only a beat | here |
+| **Chord wall**: SLAYR | pretty, emotional | one rich chord a beat on many sounds | `references/chord-wall.md` |
+| **Cloud**: Misogi, Ginseng | dreamy, weightless | chords without a third, dense arpeggios, re-chopped loops | `references/cloud.md` |
+| **UK underground**: EsDeeKid, Fakemink | empty and nervous | a lopsided snare over long notes | `references/uk-underground.md` |
+| **Electro, dance rap**: 2hollis | a glossy club | a kick on every beat, synths that pump | `references/electro-rap.md` |
+
+Not studied, only read about: **plugg** (dreamy, lazy: clean deep 808, bells and pads, claps on 2 and 4, few hats, holes), **pluggnb** (plus R&B
+chords and singing), **jerk** (staggered, doubled snares that stumble), **hyperpop, digicore** (high tuned voices, brash saws, glitches; a song).
 
 A tag such as "X type beat" names a person's current taste. Look at two recent tracks: many mix two rows.
+
+Each page opens with **Start here**: recommendations for what the person left open. Their word replaces a line, the rest stays.
+
+**Where it comes from:** about 200 beat breakdowns by **one** producer, 2025-2026. "12 of 14" means of the beats that could be read. Some of
+it may be a habit of theirs, not of the style.
 
 ## What the 808 styles share
 
@@ -48,7 +50,7 @@ Drum grids, 808 patterns, fills and the arrangement of the loop: `references/dru
 
 ## Works with
 
-How to build each sound: `music-sounds`. Reversing, chopping and grains, used in every row above: its `resampling.md`. Trap, drill, phonk:
+How to build each sound: `music-sounds`. Reversing, chopping and grains, common in the whole family: its `resampling.md`. Trap, drill, phonk:
 `music-production`, its `beats.md`.
 
 In a game or film (`audio-game`, `audio-film`): on a phone only the top is left, so check with the lows cut. A crushed master leaves no room

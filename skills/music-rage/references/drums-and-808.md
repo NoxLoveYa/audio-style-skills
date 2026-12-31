@@ -1,5 +1,8 @@
 # Drums, 808 and the loop, for the whole family
 
+The base under the style pages. `uk-underground.md` and `electro-rap.md` bring their own drums. A style page wins over this one, the person's word
+over both.
+
 Read from the playlists of one producer's beats, 2025-2026, partly checked in the sound. One bar is 16 steps, four a beat: step 1 is beat 1, step 9
 is beat 3. `x` starts a note, `-` holds it. In some beats the bar line had to be taken from the clap itself; positions may be up to a step off.
 
@@ -37,7 +40,7 @@ beats. Nobody rolls all the time. In 7 of 15 Nettspend beats the hats are a **lo
 
 ## Open hat, percussion, extras
 
-- Open hat in two beats of three, one or two a bar: most often **step 5**, then 1, 11 or 13. Try step 5 in one bar and 13 in the next. Never on
+- Open hat in two beats of three, one or two a bar: most often **step 5**, then 1, 11 or 13. Try step 5 in one bar and 13 in the next. Not on
   the clap.
 - Percussion, a triangle or a one-word chant on **5 and 11**.
 - Crash, impact or a game sound on step 1, once per 4 bars.

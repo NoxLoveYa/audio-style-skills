@@ -12,14 +12,31 @@ borrowed from EDM and old game music, plain trap drums, overdriven 808s; since a
 From about 50 beats of one producer. Drums and 808: `references/drums-and-808.md`.
 
 - OsamaSon 135-160 BPM, middle 150; Ken Carson 148; Carti about 140, a bit slower and with stranger extra sounds.
-- **Minor**: 14 of 14 and 15 of 16 project names that give a key. Natural minor or Phrygian, no raised seventh, so it never sounds "classical".
+- **Minor**: 14 of 14 and 15 of 16 project names that give a key. Natural minor or Phrygian, no raised seventh, so it does not sound "classical".
 - **One half step is the whole tension** (19 of 22 OsamaSon beats).
 - **Fifths, fourths and octaves**, few thirds. No real chord progression.
 - One note held or repeated under everything in 15 of 22.
 - 3-7 parts, usually 4-6. Almost never a kick.
 
-## The half step
+## Start here
 
+For what the person left open. Their word replaces any line; the others stay.
+
+| Choice | Recommended | Also fits |
+|---|---|---|
+| Tempo | 150 | 135-160; about 140 for the Carti side |
+| Key | minor with a flat second (Phrygian) | plain natural minor |
+| Harmony | one held root, no progression | two or three slabs that swap |
+| The rub | flat second against the root | flat sixth against the fifth |
+| Hook | three notes in equal eighths, the same bar repeated | long slabs |
+| Stacked in | three octaves, two sounds | two to five octaves |
+| Lead | three long notes, a run at the end | none |
+| Drums | clap on beat 3, gallop hats, a second snare | straight sixteenths |
+| 808 | root and half step, changing off the bar line | root and octave; two samples in turn |
+| Sound | buzzy, gated, distorted | metal guitar, chant, bell as the odd one |
+| Loudness | clipped, nearly mono below | cleaner for a game loop |
+
+## The half step
 Choose a note that does not move, then a neighbour that comes and goes:
 
 | Rub | Against | Feels like |

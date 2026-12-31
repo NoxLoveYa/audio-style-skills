@@ -36,7 +36,7 @@ The kick answers the snare. In 808 styles the 808 often **is** the kick: in 140 
 - **Snare, clap:** noise plus a tone around 180-250 Hz `(?)`. Layer a short one for the hit and a wide one for the air.
 - **Percussion** (rim, shaker, cowbell, a game sound, a gun cock) says which scene it is. One is enough.
 - Choose all of them from one kit, or put them through one bus, so that they come from one room.
-- Pick by hearing them **in the beat**, never alone.
+- Pick by hearing them **in the beat**, not alone.
 
 ## Fills and holes
 

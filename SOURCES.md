@@ -70,7 +70,7 @@ Data and tools behind the two helpers; we use none of them ourselves:
 | `music-rage`, `music-sounds` | the whole channel of BENJAMIN!, March 2025 to December 2026, 211 videos: https://www.tiktok.com/@iambenjam1n | all looked at, about 200 are breakdowns, over 100 read closely: notes, drum tracks, presets and effects on screen, tempo and levels measured by us. Counts, patterns and methods, no melodies |
 | `music-sounds`: resampling | the same, How To Sample Any Video, October 2026: https://www.tiktok.com/@iambenjam1n/video/7696540615890193695 | the steps and settings |
 | `music-sounds`: resampling | imagiro: https://imagi.ro/product/autochroma , Ouaricon: https://oaudio.io/products/ouaricon-grain-scatter , Little Fish Audio: https://www.littlefishaudio.co.uk/unracked/granular-1 , read 31 December 2026 | prices and what the free ones do; none tried |
-| `music-rage`: UK, dark | Wikipedia, UK underground rap: https://en.wikipedia.org/wiki/UK_underground_rap (CC BY-SA 4.0), read 31 December 2026 | what the scene mixes, who belongs to it |
+| `music-rage`: UK underground | Wikipedia, UK underground rap: https://en.wikipedia.org/wiki/UK_underground_rap (CC BY-SA 4.0), read 31 December 2026 | what the scene mixes, who belongs to it |
 | `music-sounds`: bass | how to make 808s, ishi, November 2026: https://www.tiktok.com/@ishiomg/video/7703249305393564941 | layers, settings on screen, recording it twice; levels measured by us |
 | `music-sounds`: leads | how to make your leads sing, ishi, November 2026: https://www.tiktok.com/@ishiomg/video/7708443598466911502 | settings on screen, vibrato by hand; slides and tempo measured by us |
 | `music-rage` | Wikipedia, Prettifun: https://en.wikipedia.org/wiki/Prettifun , Rage: https://en.wikipedia.org/wiki/Rage_(music_genre) , Plugg: https://en.wikipedia.org/wiki/Plugg_(music) , Jerk: https://en.wikipedia.org/wiki/Jerk_(music_genre) , Hyperpop: https://en.wikipedia.org/wiki/Hyperpop , Digicore: https://en.wikipedia.org/wiki/Digicore (CC BY-SA 4.0), read 31 December 2026 | how the styles are described |
@@ -130,7 +130,7 @@ Left out of the pages, or marked there:
 - The terms of ccMixter, Musopen, paid libraries and AI services: "not checked" in `sites.md`.
 - ZapSplat's page did not open for us; that it forbids automated access was read earlier by someone else on this project.
 - The rage pages: nearly everything counted comes from one producer, who also sells the sound kits seen. Their habits and the styles cannot be told apart
-  here. Bleood, Waera, Lucy Bedroque, Yeat, UK underground and club rest on one to four beats each. Small text on screen may be misread.
+  here. Bleood, Waera, Lucy Bedroque, Yeat, UK underground and electro rap rest on one to four beats each. The Start here tables are our choice from what was common there. Small text on screen may be misread.
 - The music pages: two more videos were taken apart, for the 808 and the lead. Settings are theirs, everything marked as a
   starting value is ours, and nobody has yet judged by ear a track made from these pages. The crushed voice was rebuilt on two system voices and
   agreed in pitch and rate; how it sounds was not judged.
