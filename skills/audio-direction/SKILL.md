@@ -1,6 +1,6 @@
 ---
 name: audio-direction
-description: "Load before sound-effects or music-production and before making, choosing or judging audio, even within a coding task. Covers voice lines, narration, SFX, ambience, music, silence, levels, pitch, sourcing and 'make it sound like X' for games, apps, websites and films. Also load for audio generation capabilities, Codex CLI Sound, project defaults and task overrides. Skip pure repairs."
+description: "Load before sound-effects and before making, choosing or judging audio, even within a coding task. Covers voice lines, narration, SFX, ambience, silence, levels, pitch, sourcing, a whole soundtrack and 'make it sound like X' for games, apps, websites and films. Also load for audio generation capabilities, Codex CLI Sound, project defaults and task overrides. For music alone (a style, a beat, a track, an 808 or lead) load music-direction. Skip pure repairs."
 metadata:
   audio-style-skills: true
 ---
@@ -49,7 +49,7 @@ A small job needs two or three of these steps.
 | launch film, trailer, video, reel | plus `audio-film` |
 | game, level, loop, footsteps, engine | plus `audio-game` |
 | app, website, button, notification | plus `audio-interface` |
-| a track, a jingle, a score, a loop to play under | plus `audio-music` |
+| a track, a jingle, a score, a loop to play under | plus `audio-music`; its style and sounds: `music-direction` |
 | where to get it, may I use it, credits, measuring, listening page | `audio-sources` |
 
 Words that fit several sounds:

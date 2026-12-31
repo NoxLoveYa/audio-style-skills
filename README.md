@@ -13,7 +13,8 @@ something sounds good, and these skills tell it to say so. A person listens and 
 
 ## Skills
 
-`audio-direction` is the entry: it reads the request, names the sound and points to the one or two others that matter.
+There are two entries. `audio-direction` is for sound as a whole, `music-direction` for music itself. Each reads the request, names the sound
+and points to the one or two others that matter.
 
 | Skill | Holds |
 |---|---|
@@ -24,6 +25,9 @@ something sounds good, and these skills tell it to say so. A person listens and 
 | `audio-interface` | apps and websites: when no sound is better, a small family, volume, browser rules, accessibility |
 | `audio-music` | choosing or briefing music: tempo, instruments, form, edit points, loops, found or composed |
 | `audio-sources` | sites, licences, credits, searching without ears, and the tool |
+| `music-direction` | naming a style, what every piece is made of, taking a track or a tutorial apart without ears, ways to make music, checking the match |
+| `music-sounds` | building the parts in any style: 808 and bass, leads that sing, chords and plucks, drums, pitched and crushed voices |
+| `music-rage` | the first style family: bright rage in detail, and how dark rage, plugg, jerk and hyperpop differ |
 
 Each style has one short page: touchstones, at a glance, material, envelope and space, pitch and music, silence, use, drift, check.
 
@@ -44,16 +48,16 @@ this repo.
 
 ### Make sure it loads
 
-In OpenCode only `audio-direction` shows in the skill list. It names the other six, which stay hidden (`opencode/autoinvoke: false`) and
+In OpenCode only `audio-direction` and `music-direction` show in the skill list. They name the other eight, which stay hidden (`opencode/autoinvoke: false`) and
 cost no context until one is loaded. Tools that do not know this key list them all.
 
-So everything depends on `audio-direction` being loaded, and an agent that is busy with code may not notice that a volume setting or a
+So everything depends on one of the two being loaded, and an agent that is busy with code may not notice that a volume setting or a
 list of sounds to find is sound work. Its description says so, and a rule in your global `AGENTS.md` (OpenCode) or `CLAUDE.md` (Claude
 Code) says it again in every session:
 
 ```markdown
-- Before you make, choose or judge a sound or music (effects, ambience, voices, a track, a mix), load the `audio-direction` skill, then only the
-  skills it names. This also holds when the sound is a small part of a coding task. A pure repair or a small edit to an approved sound does not
+- Before you make, choose or judge a sound (effects, ambience, voices, a mix), load the `audio-direction` skill; for music itself (a style, a
+  beat, a track, one of its sounds) load `music-direction`. Then only the skills they name. This also holds when the sound is a small part of a coding task. A pure repair or a small edit to an approved sound does not
   need it.
 ```
 
@@ -73,6 +77,13 @@ audio.py credits sounds                           write CREDITS.md; fails when a
 
 It searches Openverse without an account, the Internet Archive, and Freesound with your own free key. A licence shown by a search can be
 wrong: the source page decides. No sound files are in this repo.
+
+## Taking music apart
+
+`skills/music-direction/scripts/dissect.py` helps an agent read a song or a producer's video it cannot hear: a contact sheet, sharp frames,
+tempo, key, energy by band, hits, the line of one voice and how it slides, and whether a sound was crushed. Python 3.10 or newer with numpy,
+plus FFmpeg. It works on local files, never goes online, and its numbers are estimates that say so. How to use it:
+[taking-a-track-apart.md](skills/music-direction/references/taking-a-track-apart.md).
 
 ## Choosing how to generate audio
 
@@ -101,6 +112,8 @@ Names of games, films and products describe sounds; nothing from them is include
 - One page per style, at most 8 KB; a `SKILL.md` at most 5 KB. Same headings as its neighbours.
 - Say what it is made of, what to search for and what to leave out, what pulls it to a neighbour, what to measure and what to ask.
 - Name the page in `skills/audio-styles/SKILL.md`, and add the words people use for it to the table in `audio-direction`.
+- A style of music gets a page in its family's skill (`music-rage` is the pattern), its words in the table of `music-direction`. A sound that
+  several styles use goes into `music-sounds`. What music-skill already explains is linked, not repeated.
 - Leave "must" and "never" to safety, rights and accessibility.
 - Say when a number is a guess. Open the page behind a fact and add it to `SOURCES.md`.
 - Run `./install.ps1 -Check`.

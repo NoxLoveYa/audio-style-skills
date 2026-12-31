@@ -1,6 +1,6 @@
 # Sources
 
-Facts, dates and numbers come from the pages below, opened on 25 December 2026; the wording is ours. Everything not listed is common craft
+Facts, dates and numbers come from the pages below, opened on 25 December 2026 unless a line says otherwise; the wording is ours. Everything not listed is common craft
 knowledge or a guess, and numbers of that kind carry `(?)`, "about" or "a habit". Numbers that begin with "in one film" or "in one game set"
 come from our own first two uses, one case each. No sounds, texts or code from these sources are in this repo, except
 `install.ps1`, which is adapted from art-style-skills (same author, MIT).
@@ -66,6 +66,13 @@ Data and tools behind the two helpers; we use none of them ourselves:
 | `audio-styles`: cosy | ModeAudio, lo-fi hip-hop essentials: https://modeaudio.com/magazine/lofi-hip-hop-5-production-essentials | 60-80 beats a minute, filter around 2 kHz, one guide's view |
 | `audio-styles`: cosy | Wikipedia, Lo-fi music: https://en.wikipedia.org/wiki/Lo-fi_music (CC BY-SA 4.0) | hiss, uneven playing, room noise |
 | `audio-game` | Game Developer, the score of Untitled Goose Game: https://www.gamedeveloper.com/audio/getting-goosey-with-debussy-creating-an-adaptive-score-for-i-untitled-goose-game-i- | short sections, two performances |
+| `music-rage`, `music-sounds` | a breakdown of one beat, BENJAMIN!, December 2026: https://www.tiktok.com/@iambenjam1n/video/7722881170572184863 | the parts, notes seen in its piano rolls, our measurements of its sound and voice |
+| `music-sounds`: bass | how to make 808s, ishi, November 2026: https://www.tiktok.com/@ishiomg/video/7703249305393564941 | layers, settings on screen, recording it twice; levels measured by us |
+| `music-sounds`: leads | how to make your leads sing, ishi, November 2026: https://www.tiktok.com/@ishiomg/video/7708443598466911502 | settings on screen, vibrato by hand; slides and tempo measured by us |
+| `music-rage` | Wikipedia, Prettifun: https://en.wikipedia.org/wiki/Prettifun , Rage: https://en.wikipedia.org/wiki/Rage_(music_genre) , Plugg: https://en.wikipedia.org/wiki/Plugg_(music) , Jerk: https://en.wikipedia.org/wiki/Jerk_(music_genre) , Hyperpop: https://en.wikipedia.org/wiki/Hyperpop , Digicore: https://en.wikipedia.org/wiki/Digicore (CC BY-SA 4.0), read 31 December 2026 | how the styles are described |
+| `music-rage` | The Fader, August 2025: https://www.thefader.com/2025/08/04/prettifun-funhouse-deluxe-interview and Pitchfork, November 2024: https://pitchfork.com/reviews/albums/prettifun-funhouse/ | the quoted wish for bright, wide beats; chiptune, wall of sound, baby voice |
+| `music-sounds`: bass | Wikipedia, Roland TR-808: https://en.wikipedia.org/wiki/Roland_TR-808 (CC BY-SA 4.0) | the machine and its year |
+| `music-sounds` | KVR, Krush: https://www.kvraudio.com/product/krush-by-tritik | free, with sample rate reduction |
 | `audio-interface` | Apple, Designing Audio-Haptic Experiences, WWDC19: https://developer.apple.com/videos/play/wwdc2019/810/ | cause, harmony, use |
 
 ## Loudness, platforms and engines
@@ -118,4 +125,7 @@ Left out of the pages, or marked there:
 - A published loudness target for TikTok, Instagram or X.
 - The terms of ccMixter, Musopen, paid libraries and AI services: "not checked" in `sites.md`.
 - ZapSplat's page did not open for us; that it forbids automated access was read earlier by someone else on this project.
+- The music pages: three videos were taken apart, one each for the beat, the 808 and the lead. Settings are theirs, everything marked as a
+  starting value is ours, and nobody has yet judged by ear a track made from these pages. The crushed voice was rebuilt on two system voices and
+  agreed in pitch and rate; how it sounds was not judged.
 - The search words on the style pages were chosen by experience. They were not tested against a site.

@@ -8,7 +8,7 @@ metadata:
 
 # Choosing and briefing music
 
-Pointers, not rules. You cannot hear a track: choose by title, tags, description and measurement, bring three, and let the person listen
+Pointers, not rules. What a style is made of, and building or taking apart a track: `music-direction`. You cannot hear a track: choose by title, tags, description and measurement, bring three, and let the person listen
 **with the picture**.
 
 ## Does it need music?
