@@ -11,7 +11,9 @@ They give a track its colour and fill the middle and top. They also cause most o
 | sweet, floating | major seventh and ninth: G B D F# A |
 | soft sad | minor seventh and ninth: A C E G B |
 | dreamy, open | sus and added notes, no third |
-| hard, for distortion | root and fifth only |
+| hard, for distortion | root and fifth only, stacked in octaves |
+| hollow, neither happy nor sad | fifths on fifths: C G D |
+| one jolt of danger | the whole chord a half step up for two hits, then back |
 | jazzy, funky | ninths and thirteenths without the root, the bass plays it |
 
 - One chord a bar, or two bars, is enough. Let the top note move and it becomes a tune.
@@ -23,7 +25,7 @@ They give a track its colour and fill the middle and top. They also cause most o
 - **Held:** calm, wide; it covers everything.
 - **Struck again on every eighth, then a gap:** the chord pumps by itself, no sidechain needed. Six eighths and a rest of two is one form
   found in a rage beat.
-- **Stab:** short, off the beat, funk and house.
+- **Stab:** short, off the beat, funk and house. Or one on every beat, three quarters of it long: a wall that still breathes.
 - **Pushed:** the chord comes an eighth or sixteenth before the bar.
 - **Changes every 6 sixteenths** (3 + 3 + 3 + 3 + 4 eighths over two bars): restless without speed.
 
@@ -40,6 +42,8 @@ A pluck is a sound that closes: level and filter fall together in 100-400 ms. Sh
 - Low sustain, no slow attack. A little noise or pitch at the start gives the "tick".
 - A short delay in time with the beat makes one pluck a pattern. Reverb only on the high ones.
 
+**In three layers:** a low line that moves, one middle note hammered, a few high answers.
+
 ## Arpeggios
 
 The chord one note at a time. Old consoles did it because they had few voices; it still says **video game**.
@@ -48,6 +52,8 @@ The chord one note at a time. Old consoles did it because they had few voices; i
 - **In groups of three over four:** the pattern shifts against the bar and stays interesting for longer.
 - **With holes:** a rhythm, more human.
 - Chord tones only, so it can go very high and very fast without a wrong note.
+- **From the chords:** copy the roll, squeeze it until it is a fast run, give it another sound.
+- **The same bar under every chord** also works, with notes that fit them all; the chords seem to move more.
 - **As shimmer** keep it low in level: missed when muted, not noticed when on. **As the hook** (electro, trance) it is the lead: in front, few notes,
   one leap to remember, pumping with the kick.
 - Change the direction or one note when the loop comes round.

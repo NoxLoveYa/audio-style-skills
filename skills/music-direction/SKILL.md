@@ -34,7 +34,7 @@ Small jobs need one or two of these.
 
 | They say | Load |
 |---|---|
-| rage, melodic or bright rage, hyperpop trap, plugg, pluggnb, jerk, hoodtrap, digicore, electro or dance rap, a "type beat" of that scene, chiptune over 808s | `music-rage`: its first question is the kick |
+| rage, melodic or bright rage, hyperpop trap, plugg, pluggnb, jerk, digicore, cloud rap, UK underground, electro or dance rap, a "type beat" of that scene, chiptune over 808s | `music-rage`: its first question is the kick |
 | trap, drill, phonk, boom bap, lo-fi | `music-production`: its `beats.md` and `style-map-beats.md` |
 | house, techno, trance, future bass, synthwave, chiptune | its `electronic.md` |
 | funk, acid jazz, jazz, blues, bossa nova, city pop | its `jazz-and-funk.md` |
@@ -51,7 +51,7 @@ the person builds the track in their own program. Not installed, or not listed: 
 
 | They ask about | Load |
 |---|---|
-| 808, bass, sub; lead, "make it sing"; chords, pads, plucks, arps; drums, hats; a pitched, crushed or chopped voice | `music-sounds` |
+| 808, bass, sub; lead, "make it sing"; chords, pads, plucks, arps; drums, hats; a pitched, crushed or chopped voice; sampling, reversing, a synth patch | `music-sounds` |
 | a track under a film, a loop, choosing or briefing one, fitting it to cuts | `audio-music` |
 | music that follows play; a trailer | `audio-game`; `audio-film` |
 | finding a track, licences, credits | `audio-sources` |

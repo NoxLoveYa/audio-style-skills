@@ -45,7 +45,10 @@ Without Serum: Vital has mono, legato, glide and phase distortion between oscill
 - Two bars. Copy them, change some notes, end higher. Then again.
 - Mostly steps; the one jump is what people remember.
 - Short groups of 3 + 3 + 2 sixteenths dance, even eighths march.
-- Two leads: let them **answer** each other, or put one an octave higher and quieter. Never two tunes at once.
+- **Two or three small leads** instead of one busy one: each a few notes with its own gaps, one in bars 1 and 3, the other in between. Or one an
+  octave higher and quieter. Never two tunes at once.
+- **A run** up or down in the last half bar, on its own sound, turns the loop round.
+- **One long note** for a whole bar or loop, very high and quiet, is a part too.
 - Register: over the chords and under what pierces. A line that stays above about 1.5 kHz `(?)` tires in a loop.
 
 ## Goes wrong

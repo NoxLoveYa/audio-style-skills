@@ -1,80 +1,92 @@
 # Bright, melodic rage
 
-Trap drums and a distorted 808 under happy, wide video game synths.
+A clipped 808 under four to seven happy, high, busy synths.
 
 ## Touchstones
 
-Search words: melodic rage, bright rage, hyperpop trap, pluggnb rage, chiptune trap; "prettifun type beat" and its neighbours. Writers describe
-that music as rage, hyperpop and melodic trap together, with chiptune in it, a wall of sound and a baby-voiced delivery; the artist asked for
-beats that are "very synth heavy, bright, wide, colorful". Older relatives: Pi'erre Bourne's beats, future bass, handheld console music.
+Search words: Prettifun, Lucy Bedroque, Bleood, Waera type beat; melodic rage, hyperpop trap, chiptune trap. Writers hear rage, hyperpop, melodic
+trap and chiptune in it, a wall of sound and a baby-voiced delivery; one artist asked for beats that are "very synth heavy, bright, wide,
+colorful". Older relatives: Pi'erre Bourne, future bass, handheld console music.
 
 ## At a glance
 
-- 140-160 BPM `(?)`, half-time body.
-- **Major, with sevenths and ninths.** That alone separates it from dark rage.
-- Two or three synth parts that all move, and an 808 that eats the rest.
-- Clean ideas, dirty sound: a sweet tune, crushed.
+From 14 beats of one producer. Drums and 808: `references/drums-and-808.md`.
 
-## One beat, taken apart
+- 132-160 BPM, mostly 148-160, half-time body.
+- **Bright is the sound and the register, not the key.** 6 major, 7 minor. What stays is the **sevenths and ninths** (9 of 9 progressions) and
+  notes high over middle C.
+- **Two chords are enough**, a bar or two each. Three or four are the exception, one held note is Bleood's way.
+- Chords are **struck, not held** (8 of 10).
+- A **fast arpeggio** in 12 of 14. Two or three small leads in 10.
+- The same roll on two or more sounds in at least 8.
 
-A 16-second breakdown from December 2026. *Seen* in its piano rolls, *measured* in its sound, one beat only:
+## The parts
 
-| Part | What it did | |
-|---|---|---|
-| Tempo, key | 150 BPM, G major | measured, seen |
-| Form | 8 bars, four chords and the same again | seen |
-| Chords | I, ii, IV, IV as sevenths and ninths; two synths on the same notes; struck again on every eighth, six times, then a gap; the top note moves | seen |
-| Pluck | even sixteenths, chord tones over more than two octaves, very high | seen |
-| Two leads | short high notes in 3 + 3 + 2, sliding | seen, measured |
-| Bass synth | roots on few, uneven sixteenths | seen |
-| 808 | roots, starts about 3 semitones high and falls in 0.2 s | measured |
-| Hats | eighths with sixteenths between | measured |
-| Snare | not separable; beat 3 is usual | guess |
-| Width | sub narrow, chords wider, leads widest | measured |
-| Loudness | peaks at +1.6 dBTP; about 75 % of the energy under 120 Hz | measured |
-| Voice | the opening line, very high and crushed to 6.5 kHz; its last word chopped into a drum fill before the drop | measured |
+| Part | What it does |
+|---|---|
+| Chords, 2-3 sounds | one roll, from about middle C to two octaves up; the top note moves and becomes a tune |
+| Pulse | see below; this is the groove of the synths |
+| Arpeggio | sixteenths over 2-4 octaves, quiet; may play the **same bar under every chord** |
+| Leads | one-bar cells of a few neighbouring notes, one long note on top; the second answers |
+| Chopped or grainy layer | a rendered loop, sliced, reversed, an octave up: `music-sounds`, its `resampling.md` |
+| Synth bass | sometimes, roots over the 808 |
+| Voice | seldom: a crushed high line, or one word as a drum |
 
-Another producer's lead lesson of the same scene: 140 BPM, **F minor** with sevenths, chords changing every 6 sixteenths, a lead with hand-made
-vibrato. So minor occurs too; it then sounds wistful rather than dark.
+**Four pulses** for the chords:
+
+```text
+eighths, then a gap   x.x. x.x. x.x. ....
+quarters with a rest  x... x... x... ....
+3 + 3 + 2             x--- --x- ---- x---      starts on 1, 7, 13
+stutter               sixteenths, eighths and quarters mixed, the same in every chord
+```
 
 ## Build it
 
-1. **Chords**, four bars, sevenths and ninths, struck in eighths. If they are not pretty alone, stop here and change them.
-2. **Pluck**: the same chords as a fast arpeggio, an octave or two up, quiet.
-3. **808** on the roots: `music-sounds/references/bass-and-808.md`. Leave holes.
-4. **Lead**: two bars, few notes, slides: `music-sounds/references/leads.md`.
-5. **Drums**: hats in eighths with some doubles, snare or clap on 3, one odd game-like percussion.
-6. **Second round**: one note, one fill, one muted part.
-7. **Clip** the whole mix until it holds together, and stop before the chords turn to noise.
-8. **A voice** for the start or the fill, if wanted: `music-sounds/references/voices.md`.
+1. Two chords with sevenths or ninths, in one of the pulses. If they are not pretty alone, stop here and change them.
+2. Copy the roll to a second and third sound: one body, one edge, one sparkle.
+3. Arpeggio an octave or two higher, low in level.
+4. 808 with long notes, no kick, clap on 3, hats, a second snare.
+5. Two small leads that take turns.
+6. Render the melody, chop or reverse it, lay it back quietly.
+7. Holes: cut the whole mix for a moment before the loop turns.
+8. Clip the mix until it holds together, and stop before the chords turn to noise.
 
-Arrangement: hook in the first seconds; mute the 808 for a bar before each return; a verse is the loop without the lead.
+The clearest example, one beat measured closely: 150 BPM, G major, four chords, chords struck in eighths by two synths, pluck in sixteenths, an 808
+that starts about 3 semitones high and falls in 0.2 s, a voice crushed to 6.5 kHz as a pickup. Two other 808s of this style did not fall.
+
+## Its neighbours inside the style
+
+- **Bleood** (2 beats): no progression, one held note with octave jumps, minor or with a half step, reversed loops, effects. Close to dark rage.
+- **Lucy Bedroque** (1): two very slow chords, 808 notes of two bars, eighth hats, narrow and heavily clipped.
+- **Waera** (1): walking synth bass, a chopped melody as the main part, very wide.
+
+One or two beats each: examples, not rules.
 
 ## As a prompt
 
-> Bright melodic rage instrumental, 150 BPM, G major, half-time trap drums. Wide detuned saw chords with major sevenths and ninths, struck again on
-> every eighth. Very high chip-like pluck running in sixteenths. Two short sliding synth leads. Distorted 808 on the roots with a falling start.
-> Playful, euphoric, crushed and loud, dry. Starts on the full hook, no intro, no fade. No vocals, no guitar, no strings.
+> Bright melodic rage instrumental, 152 BPM, half-time: clap on beat three, no kick drum, long distorted 808 notes. Two chords with sevenths and
+> ninths, struck again in short pulses by several wide detuned synths. Very high chip-like arpeggio in sixteenths. Two short leads answering each
+> other. Chopped and reversed bits of the melody. Playful, euphoric, crushed and loud. Starts on the full hook, no intro, no fade. No vocals, no
+> guitar, no strings.
 
-A generator tends to make it cleaner, slower and more like festival music than the scene is `(?)`. Name "crushed", "chip-like" and "dry", and leave
-"epic" out.
+A generator tends to make it cleaner, slower and more like festival music than the scene is `(?)`. Leave "epic" out.
 
 ## Drift
 
-- Minor triads and one hook: dark rage.
-- Clean bass and holes: plugg.
-- Long build-ups, big reverb, supersaw drops: festival EDM or future bass.
-- Pure square waves without weight: chiptune.
-- Every part distorted equally: noise. Keep the tune readable.
-- Bells and minor keys over neat hats: ordinary melodic trap.
+- One hook on a held note, half steps: dark rage.
+- Clean bass, holes, bells: plugg.
+- One rich chord per beat on piano and pads: chord wall.
+- Build-ups, big reverb, supersaw drops: festival EDM.
+- Every part equally loud and distorted: noise.
 
 ## In a game or film
 
-- It is a mood of joy and overload. Good for a character's theme, a win, a shop, a trailer with fast cuts. Tiring as a bed for an hour.
-- For a loop: tame the master, drop one lead, and leave holes.
-- Steps, hits or cuts that follow the beat: at 150 BPM an eighth is 0.2 s, at 140 it is 0.214 s.
+Joy and overload: a character's theme, a win, a shop, a trailer with fast cuts. Tiring as a bed for an hour. For a loop: tame the master, drop
+one lead, leave holes. At 150 BPM an eighth is 0.2 s, for hits and cuts on the beat.
 
 ## Check
 
-Measure: tempo, bass roots, energy under 120 Hz near 70-80 %, width of the leads, the tune with everything under 400 Hz cut. Ask: "Happy or
-silly?" "Can you still hear the tune when the 808 comes in?" "Would you skip it the third time?"
+Measure: tempo, energy under 120 Hz near 65-93 %, the tune with everything under 400 Hz cut. **Do not trust a key detector on the full mix**: a
+distorted 808 adds its own major third, and a minor beat reads as major. Ask: "Can you still hear the tune when the 808 comes in?" "Would you skip
+it the third time?"

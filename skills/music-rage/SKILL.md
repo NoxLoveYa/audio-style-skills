@@ -1,60 +1,55 @@
 ---
 name: music-rage
-description: "Rage and its neighbours, the melodic trap of the internet: bright melodic rage, dark rage, plugg and pluggnb, jerk and hoodtrap, hyperpop, digicore and electro or dance rap. What each is made of in tempo, harmony, drums, 808, synths, voice and loudness, how they differ, what makes one drift into another. Use for a type beat of this scene, or for happy video game synths over distorted 808s."
+description: "Rage and its neighbours, the melodic trap of the internet: bright rage, dark rage, crowded and chopped rage, chord-wall and cloud beats, plugg and pluggnb, jerk, hyperpop, UK underground, electro and dance rap. What each is made of in tempo, harmony, drums, 808, layers and loudness, counted over about 200 breakdowns of one producer, how they differ, what makes one drift into another. Use for a type beat of this scene, or for video game synths over distorted 808s."
 metadata:
   opencode/autoinvoke: false
   audio-style-skills: true
 ---
 
-# Rage, plugg and their neighbours
+# Rage and its neighbours
 
-Pointers, not rules. These scenes move every few months and their names overlap: a track from this season beats this page. Artists' names are
-search words here. Turn them into traits before you write a prompt or a brief.
+Pointers, not rules. These scenes move every few months: a track from this season beats this page. Artists' names are search words here. Turn
+them into traits before you write a prompt or a brief.
+
+**Where it comes from:** about 200 beat breakdowns by **one** producer, 2025-2026. "12 of 14" means of the beats that could be read. It may
+be a habit of theirs, not of the style.
 
 ## First: does the kick hit every beat?
 
-Yes: it is dance music with this scene's sounds, the last row below. Nothing under "What the 808 styles share" holds for it. No: go on.
+Yes: dance music with this scene's sounds, `references/uk-and-club.md`. No: go on.
 
 ## Which one
 
-| Style | Reads as | Give-away |
-|---|---|---|
-| **Bright, melodic rage** | happy, sugary, a video game on fire | major chords with sevenths, chip plucks, crushed 808: `references/bright-rage.md` |
-| **Dark rage** | a mosh pit | one short, wide, detuned synth hook in minor, 808 distorted, little else |
-| **Plugg** | dreamy, airy, lazy | clean deep 808, bells and soft pads, claps on 2 and 4, few hats, holes |
-| **Pluggnb** | plugg in love | the same with lush R&B chords and sung melody |
-| **Jerk, hoodtrap** | fidgety, twitchy | staggered, doubled snares that stumble; hoodtrap is the heavier one |
-| **Hyperpop, digicore** | pop turned up too far | high tuned voices, brash saws, glitches, compression as an effect; needs a song, not only a beat |
-| **Electro, dance rap** (2hollis and around) | a glossy club, fast and wide | kick on every beat, claps on 2 and 4, 16th hats, a synth hook that pumps with the kick, bass on the roots instead of an 808 |
+| Style, search words | Reads as | Give-away | Load |
+|---|---|---|---|
+| **Bright rage**: Prettifun, Lucy Bedroque, Bleood | sugary, a video game on fire | sevenths struck in a pulse, a very high arpeggio, 4-7 parts | `references/bright-rage.md` |
+| **Dark rage**: OsamaSon, Ken Carson, Playboi Carti, Yeat | a siren over an earthquake | minor, one half step that rubs, the same shape stacked over octaves | `references/dark-rage.md` |
+| **Crowded rage**: Che, Nettspend | bright, high, chopped | plucks in three layers, hollow chords, a cut-up voice | `references/crowded-rage.md` |
+| **Chord wall**: SLAYR; **cloud**: Misogi, Ginseng | pretty, dense, dreamy | one rich chord roll copied to many sounds, small leads taking turns | `references/chord-wall.md` |
+| **UK underground**: EsDeeKid, Fakemink, Fimiguerrero; **electro**: 2hollis | empty and nervous; or a club | a lopsided snare over long notes; or a kick on every beat | `references/uk-and-club.md` |
+| **Plugg**, **pluggnb** | dreamy, lazy; in love | clean deep 808, bells and pads, claps on 2 and 4, few hats, holes; plus R&B chords and singing | here |
+| **Jerk** | fidgety | staggered, doubled snares that stumble | here, and the grids below |
+| **Hyperpop, digicore** | pop turned up too far | high tuned voices, brash saws, glitches; needs a song, not only a beat | here |
 
-A tag such as "X type beat" names a person's current taste. Look at two of their recent tracks before you place it: many mix two rows.
-
-**Quick test:** are the chords happy? Bright rage, plugg or hyperpop. Is the 808 dirty? Rage or hyperpop. Does the snare stumble? Jerk. Would you
-fall asleep to it? Plugg. Would a club DJ play it? Electro.
+A tag such as "X type beat" names a person's current taste. Look at two recent tracks: many mix two rows.
 
 ## What the 808 styles share
 
-- **The 808 is the band.** It plays the roots, replaces the kick and takes most of the energy. Everything else sits above it.
-- **A loop of 4 or 8 bars** that is good enough to repeat, made of three to five parts. The change comes from muting parts.
-- **Synths, not samples of instruments.** Consoles and trance are the grandparents.
-- **Half time:** 130-170 BPM on paper `(?)`, half of that in the body. The three videos we took apart ran at 140 and 150.
-- **Loud on purpose.** Clipping is part of the sound of rage and hyperpop, not of plugg.
-- **Short:** two minutes, sometimes one. The hook starts within seconds.
+Drum grids, 808 patterns, fills and the arrangement of the loop: `references/drums-and-808.md`. In short:
 
-## From one to the other
-
-| From | To | Change |
-|---|---|---|
-| bright rage | dark rage | minor or bare fifths, drop the pluck, one hook instead of three |
-| bright rage | plugg | clean the 808, take out half the hats, clap on 2 and 4, bells for saws, turn it down |
-| plugg | pluggnb | richer chords, more changes, room for a singer |
-| any | jerk | keep the chords, move and double the snares |
-| bright rage | true chiptune | take the 808 and the distortion away, one voice per part |
+- **There is no kick.** 140 of 151 beats with readable drum tracks have none; the 808 is the kick.
+- **The clap is on beat 3**, 49 of 49 where it could be placed. A second, softer one just before or after the bar line makes the bounce.
+- **138-160 BPM**, half of that in the body. Middle: Misogi, Fakemink 137; SLAYR 143; the others about 146-154.
+- **One thing is loud.** About 90 % of the energy sits under 120 Hz; synths played alone are some 20 dB quieter than the beat. Pile up parts,
+  keep each one small.
+- **One idea on many sounds.** The same notes on two to four synths, not four tunes.
+- **4 bars, 8 at most.** Change comes from muting and swapping parts, not from new drum patterns.
+- **No slides in the 808** in almost every beat checked. Loud and clipped: peaks at +3 to +6 dBTP after TikTok's encoder.
 
 ## Works with
 
-How to build each sound: `music-sounds`; its 808, leads and crushed voice come from this scene, and pumping is in its first page. Trap, drill,
-phonk: `music-production`, its `beats.md`. The electro row: its `electronic.md`.
+How to build each sound: `music-sounds`. Reversing, chopping and grains, used in every row above: its `resampling.md`. Trap, drill, phonk:
+`music-production`, its `beats.md`.
 
-Use in a game or a film: `audio-game`, `audio-film`. Two warnings there. The weight is all under 120 Hz, so on a phone only the top is left:
-check it with the lows cut. And a crushed master leaves no room for effects or speech: ask for stems, or a version that is not clipped.
+In a game or film (`audio-game`, `audio-film`): on a phone only the top is left, so check with the lows cut. A crushed master leaves no room
+for effects or speech: ask for stems, or a version that is not clipped.

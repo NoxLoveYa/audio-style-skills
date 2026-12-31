@@ -35,6 +35,9 @@ Go in this order: sheet, then the sharp frames, then numbers for what the pictur
 - **One sharp frame for every new caption or window.** On the sheet, plugin and preset names cannot be read and are easily missed.
 - **Knobs move while the maker talks.** Take the frame at the **end** of each step.
 - **Read notes with the keys.** Count rows from a labelled C, count columns from the bar lines. FL Studio's C5 is middle C.
+- **The project name in the title bar** often holds tempo and key ("0470 ... B.153 F MIN"), and the playlist the name of every drum and preset.
+- **Drum grid without ears:** the playlist draws the notes of each drum track. Count them against the bar lines, then check hats with `hits`.
+- Trust **intervals** over note names: a project may be tuned up or down as a whole.
 - **Small overview above a piano roll** shows the bars outside the window: enough to see that bars 3 and 4 differ.
 - **Tempo off the screen:** the playhead crosses one bar in 240 / BPM seconds. Two frames are enough, and they beat a doubtful estimate.
 - **Speech:** a speech model gives the steps. Set `HF_HOME` to the temporary folder first, or the model stays on the PC. Hand it raw sound
@@ -57,7 +60,18 @@ for s in model.transcribe(np.fromfile("talk.raw", np.float32))[0]:
 - Breakdown videos play parts alone. Give `--from` and `--to` for each; a full mix hides nearly everything.
 - Compare a step with the one before: what did it change in level, top, width?
 - Tempo estimates may be half or double, and a part without drums can be a beat or two off: measure where the kick plays. Key estimates mix up a key with its relative: the bass decides.
+- **Major or minor under a distorted 808:** its overtones add a major third that nobody plays. Decide from the piano rolls or a part played alone.
 - `pitch` follows one line. With chords under it, trust only what repeats.
+
+## One track or a style?
+
+One beat is an example. "Major chords" was true of the first bright rage beat we read and wrong for half of the next thirteen. For a style:
+
+1. Take ten or more tracks with the same label, from more than one maker if you can. `yt-dlp --flat-playlist -J PROFILE` lists a whole channel.
+2. Prepare all of them by script: `sheet` and `measure` for each, one table. Sort by the label on the screen, not only by the title.
+3. Read ten closely. **Count:** "a held note under everything: 15 of 22 read". Say what you did not read.
+4. Compare neighbours. A trait that every style has is not a give-away.
+5. All from one maker? Then part of it is that person's habit. Say so.
 
 ## 4. What it cannot tell
 

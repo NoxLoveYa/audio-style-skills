@@ -17,6 +17,8 @@ Pointers, not rules. The style decides **which** sound, these pages **how**. Loa
 | Chords, pads, plucks, arps | colour, width, motion in the middle and top | `references/chords-and-plucks.md` |
 | Drums, hats, fills | where the body moves | `references/drums.md` |
 | Voice as a sound: high, crushed, chopped | a face, a hook, a joke | `references/voices.md` |
+| A part rendered, chopped, reversed, grained; sampling a recording | glitter, ghosts, a second hook | `references/resampling.md` |
+| The synth patch itself, and layers from one roll | the material | `references/synth-patches.md` |
 
 ## What every synth sound is made of
 
@@ -31,9 +33,11 @@ Pointers, not rules. The style decides **which** sound, these pages **how**. Loa
 ## The step that people miss
 
 - **Record it and treat it again.** A sound printed to audio is the same on every hit and can be crushed, cut and pitched a second time.
-  Most sounds that seem impossible went through this twice.
+  Most sounds that seem impossible went through this twice: `references/resampling.md`.
 - **Notes make sounds.** Overlaps, very short notes and gaps do as much as the synth: `references/leads.md`.
 - **Layers have jobs.** One for weight, one for character, one for width. A layer that nobody misses when it is muted goes out.
+
+- **One idea, several sounds.** Copy the same notes to two or three synths before you write another part.
 
 ## Pumping
 

@@ -26,8 +26,8 @@ and points to the one or two others that matter.
 | `audio-music` | choosing or briefing music: tempo, instruments, form, edit points, loops, found or composed |
 | `audio-sources` | sites, licences, credits, searching without ears, and the tool |
 | `music-direction` | naming a style, what every piece is made of, taking a track or a tutorial apart without ears, ways to make music, checking the match |
-| `music-sounds` | building the parts in any style: 808 and bass, leads that sing, chords and plucks, drums, pitched and crushed voices |
-| `music-rage` | the first style family: bright rage in detail, and how dark rage, plugg, jerk and hyperpop differ |
+| `music-sounds` | building the parts in any style: 808 and bass, leads that sing, chords and plucks, drums, pitched and crushed voices, chopping and reversing your own parts, what working synth patches share |
+| `music-rage` | the first style family, counted over about 200 beat breakdowns: bright, dark and crowded rage, chord walls and cloud beats, UK underground and club, with drum and 808 grids |
 
 Each style has one short page: touchstones, at a glance, material, envelope and space, pitch and music, silence, use, drift, check.
 

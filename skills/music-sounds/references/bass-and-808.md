@@ -22,7 +22,7 @@ some dirt. It plays the root notes and is kick and bass in one.
 3. A little saturation, so that it has harmonics.
 4. **One note at a time.** Let each note cut the last one, or two low tails blur.
 5. **Tune it.** Find the sample's note and tell the sampler. An 808 out of tune with the chords makes the whole beat sound wrong.
-6. Slides: overlap two notes with glide on, at the end of a phrase, not on every note.
+6. Slides: overlap two notes with glide on, at the end of a phrase, not on every note. In rage they are rare; drill lives from them.
 
 ## A distorted 808 with growl
 
@@ -46,9 +46,12 @@ sine. If the sine is gone after distortion, split: distort a copy with the lows 
 ## What it plays
 
 - Roots, in the rhythm of the kick or instead of it. Leave the snare alone.
-- Holes make it hit. A bar with three notes is often stronger than one with eight.
+- Few changes make it hit. A bar with one to three notes is often stronger than one with eight.
+- **Change off the bar line:** a note that starts on beat 4 and holds into the next bar pulls the loop forward. Grids: `music-rage`, its
+  `drums-and-808.md`.
+- Two 808 samples that take turns, one a bar or one a section, keep a short loop alive.
 - In the high octave for one note, as a fill.
-- Range: about 35-65 Hz for the lowest notes `(?)`. A song in E or F sits well; in C you choose between very low and rather high.
+- Range: about 33-55 Hz in rage beats we measured, a little higher elsewhere `(?)`. A song in E or F sits well; in C you choose between very low and rather high.
 
 ## With a kick
 
