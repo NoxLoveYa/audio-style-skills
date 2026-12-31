@@ -21,7 +21,7 @@ $ErrorActionPreference = "Stop"
 if ($Check -and $Uninstall) { throw "-Check and -Uninstall do not go together. Nothing was changed." }
 $Target = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($Target)
 $source = Join-Path $PSScriptRoot "skills"
-$router = "audio-direction"
+$entries = @("audio-direction", "music-direction") # the listed skills; every other one stays hidden
 $tool = "audio-sources" # holds scripts/audio.py, which any skill may name
 $skills = @(Get-ChildItem -LiteralPath $source -Directory)
 
@@ -112,7 +112,7 @@ foreach ($dir in $skills) {
     if ($head -notmatch "(?m)^name: $([regex]::Escape($id))$") { $problems += "${id}: name does not match the folder" }
     if ($head -notmatch '(?m)^description: "(?:[^"\\]|\\.)+"$') { $problems += "${id}: description must be one line in double quotes" }
     if (-not (Test-Marker $head)) { $problems += "${id}: missing 'audio-style-skills: true' under metadata" }
-    if (($id -eq $router) -eq ($head -match 'opencode/autoinvoke: false')) { $problems += "${id}: only $router is listed, every other skill has 'opencode/autoinvoke: false'" }
+    if (($entries -contains $id) -eq ($head -match 'opencode/autoinvoke: false')) { $problems += "${id}: only $($entries -join ' and ') are listed, every other skill has 'opencode/autoinvoke: false'" }
     foreach ($md in Get-ChildItem -LiteralPath $dir.FullName -Recurse -File -Filter *.md) {
         $label = $md.FullName.Substring($source.Length + 1); $limit = if ($md.Name -eq "SKILL.md") { 5120 } else { 8192 }
         if ($md.Length -gt $limit) { $problems += "${label}: over $limit bytes" }
@@ -122,19 +122,33 @@ foreach ($dir in $skills) {
             if (-not (Test-Path -LiteralPath (Join-Path $source "$owner/references/$($m.Groups[2].Value)"))) { $problems += "${label}: names $owner/references/$($m.Groups[2].Value), which does not exist" }
         }
         # A script is named alone or inside a command; without a skill in front it is this skill's or the tool's.
-        foreach ($m in [regex]::Matches($text, '(?<![\w./-])(?:(audio-[a-z]+)/)?scripts/([\w-]+\.py)\b')) {
+        # music-production is another project's skill: naming it, or its scripts, is free.
+        foreach ($m in [regex]::Matches($text, '(?<![\w./-])(?:((?:audio|music)-[a-z-]+)/)?scripts/([\w-]+\.py)\b')) {
+            if ($m.Groups[1].Value -eq "music-production") { continue }
             $owners = if ($m.Groups[1].Success) { @($m.Groups[1].Value) } else { @($id, $tool) }
             if (-not ($owners | Where-Object { Test-Path -LiteralPath (Join-Path $source "$_/scripts/$($m.Groups[2].Value)") })) { $problems += "${label}: names $($m.Value), which does not exist" }
         }
-        foreach ($m in [regex]::Matches($text, '`(audio-[a-z]+)`')) { if ($ids -notcontains $m.Groups[1].Value) { $problems += "${label}: names $($m.Groups[1].Value), which is not a skill" } }
+        foreach ($m in [regex]::Matches($text, '`((?:audio|music)-[a-z-]+)`')) { if (($ids + "music-production") -notcontains $m.Groups[1].Value) { $problems += "${label}: names $($m.Groups[1].Value), which is not a skill" } }
         if ($md.Name -ne "SKILL.md" -and -not [IO.File]::ReadAllText($file).Contains("references/$($md.Name)")) { $problems += "${label}: its SKILL.md never names it" }
     }
 }
-$routerFile = Join-Path $source "$router/SKILL.md"
-if (Test-Path -LiteralPath $routerFile) {
-    $routerText = [IO.File]::ReadAllText($routerFile)
-    foreach ($id in $ids | Where-Object { $_ -ne $router }) { if (-not $routerText.Contains("``$id``")) { $problems += "$router does not name $id" } }
-} else { $problems += "${router}: the router skill is missing" }
+$texts = @{}
+foreach ($id in $entries) {
+    $file = Join-Path $source "$id/SKILL.md"
+    if (Test-Path -LiteralPath $file) { $texts[$id] = [IO.File]::ReadAllText($file) }
+}
+if (-not $texts[$entries[0]]) { $problems += "$($entries[0]): the entry skill is missing" }
+else {
+    foreach ($id in $ids | Where-Object { $entries -notcontains $_ }) {
+        if (-not ($texts.Values | Where-Object { $_.Contains("``$id``") })) { $problems += "no entry skill names $id" }
+    }
+}
+if ($texts.Count -eq 2) {
+    foreach ($id in $entries) {
+        $other = $entries | Where-Object { $_ -ne $id }
+        if (-not $texts[$id].Contains("``$other``")) { $problems += "$id does not name $other" }
+    }
+}
 if ($problems) { throw "Check failed:`n  $($problems -join "`n  ")" }
 "checked $($skills.Count) skills"
 if ($Check) { return }
