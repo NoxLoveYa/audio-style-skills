@@ -5,7 +5,7 @@ read, so these are examples, not a survey.
 
 ## Touchstones
 
-Search words: EsDeeKid, Fakemink, Fimiguerrero, UK underground, moody jerk; 2hollis, Earfzilla, electro, dance rap. The UK scene mixes cloud rap,
+Search words: EsDeeKid, Fakemink, Fimiguerrero, UK underground; 2hollis, Earfzilla, electro, dance rap. The UK scene mixes cloud rap,
 plugg, rage and jerk.
 
 ## Which one
@@ -17,7 +17,7 @@ plugg, rage and jerk.
 | Snare or clap | the lopsided figure | beats 2 and 4, or only 3 |
 | Notes | long, 1-4 a bar, drones | hooks in sixteenths, or repeated notes |
 | Sounds | strings, electric piano, bells, plain presets | glossy synths, pumping |
-| Low end | 808 on one note for bars | bass on the roots, often with a sub |
+| Low end | 808 on one note for bars | bass on the roots, sometimes with a sub |
 
 ## UK: the lopsided snare
 
@@ -48,7 +48,7 @@ hat      xxxx xxxx xxxx xxxx     or eighths
 open     ..x. ..x. ..x. ..x.     between the kicks
 ```
 
-- 122-135 BPM. The hook is an unbroken arpeggio in sixteenths, or one note hit eight times and then the next.
+- 122-135 BPM. The hook: an arpeggio in sixteenths (2hollis), or one note hit four or eight times in eighths, then the next (Earfzilla).
 - **Double everything once:** bass and sub play the same notes, pluck and lead play the same notes.
 - **Pump** synths and bass with the kick: `music-sounds`, first page. In one track the dip was about 30 dB.
 - A gap of nothing before the drop, a fast kick roll into it.

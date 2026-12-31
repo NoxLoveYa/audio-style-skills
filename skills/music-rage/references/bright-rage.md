@@ -15,7 +15,7 @@ From 14 beats of one producer. Drums and 808: `references/drums-and-808.md`.
 - 132-160 BPM, mostly 148-160, half-time body.
 - **Bright is the sound and the register, not the key.** 6 major, 7 minor. What stays is the **sevenths and ninths** (9 of 9 progressions) and
   notes high over middle C.
-- **Two chords are enough**, a bar or two each. Three or four are the exception, one held note is Bleood's way.
+- **Two chords are enough**, a bar or two each (5 of 12 read). Three or so in 4, one held note in 3 (both Bleood beats among them).
 - Chords are **struck, not held** (8 of 10).
 - A **fast arpeggio** in 12 of 14. Two or three small leads in 10.
 - The same roll on two or more sounds in at least 8.
@@ -24,7 +24,7 @@ From 14 beats of one producer. Drums and 808: `references/drums-and-808.md`.
 
 | Part | What it does |
 |---|---|
-| Chords, 2-3 sounds | one roll, from about middle C to two octaves up; the top note moves and becomes a tune |
+| Chords, 2-3 sounds | one roll, from under middle C to two octaves over it; the top note moves and becomes a tune |
 | Pulse | see below; this is the groove of the synths |
 | Arpeggio | sixteenths over 2-4 octaves, quiet; may play the **same bar under every chord** |
 | Leads | one-bar cells of a few neighbouring notes, one long note on top; the second answers |
@@ -36,9 +36,9 @@ From 14 beats of one producer. Drums and 808: `references/drums-and-808.md`.
 
 ```text
 eighths, then a gap   x.x. x.x. x.x. ....
-quarters with a rest  x... x... x... ....
-3 + 3 + 2             x--- --x- ---- x---      starts on 1, 7, 13
-stutter               sixteenths, eighths and quarters mixed, the same in every chord
+quarters with a rest  x... x... x... x... | x... x... x... ....
+3 + 3 + 2             x--- ..x- --.. x-..      starts on 1, 7, 13
+stutter               sixteenths, eighths and quarters mixed unevenly
 ```
 
 ## Build it

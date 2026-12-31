@@ -1,7 +1,7 @@
 # Render it, then play it again
 
 Turning a finished part into audio and treating it as new material: chop, reverse, change pitch, scatter into grains. In about 200 beats of one
-rage producer this was one of the most common tricks, and it gives glitter no preset has.
+rage producer this came back again and again, most in the cloud and Nettspend beats, and it gives glitter no preset has.
 
 **Whose sound?** Your own part, your own recording, or a sample whose licence allows it. A clip from a video or an old song belongs to somebody, the
 recording **and** the tune, also when it is reversed and unrecognisable. For a game or anything sold: only what is cleared.
@@ -41,12 +41,12 @@ As one tutorial shows it *(tutorial)*, from a phone clip of someone singing at a
 2. **Pitch down 2 semitones. Reverse.** Now it is a texture, not a song.
 3. **Grains:** an octave up, length about 130 ms, grid 1/16, 20 % mixed in. Then a second granular effect as a space.
 4. Loop the best part four times.
-5. Lay a voice over it, chop that voice: a stutter between two neighbouring slices, a pause, a run up.
+5. Lay a voice over it, chop that voice: a stutter between two neighbouring slices onto a longer hit, a short low pickup, a run up.
 6. **Real things under it:** short repeated strings, a few long cello notes, a detuned bass with two long notes. They make the haze sound like a
    record.
 7. **Render everything, chop once more** for bounce. Take the live parts out.
 8. Drums last, with the melody ducking under the kick.
-9. The un-chopped parts, filtered or faded in, are now the intro.
+9. The live parts, with an effect rising into the drop, are now the intro.
 
 ## Ghosts from one recording
 
@@ -55,7 +55,7 @@ a bed; one reversed at half speed for the break. That is a whole arrangement fro
 
 ## Tools
 
-- **Grains:** imagiro Autochroma is the one seen (40 dollars, with a demo). Free: Ouaricon Grain Scatter follows the tempo and keeps grains in a
+- **Grains:** imagiro Autochroma is the one seen most (40 dollars, with a demo). Free: Ouaricon Grain Scatter follows the tempo and keeps grains in a
   scale; Granular 1 by Little Fish Audio is based on Clouds.
 - **Step effects:** Effectrix 2, ShaperBox 3, Infiltrator, Arturia Efx Fragments and Efx Motions were seen, all paid. In FL Studio, Gross Beat or a
   volume automation do much of it.

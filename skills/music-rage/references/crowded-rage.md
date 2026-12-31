@@ -13,24 +13,24 @@ From 17 Che and 21 Nettspend beats of one producer. Drums and 808: `references/d
 
 | | Che | Nettspend |
 |---|---|---|
-| Tempo | 146-163, middle 150 | 138-164, middle 150 |
+| Tempo | 146-163 in 15 of 17, middle 150 | 138-164, middle 150 |
 | Key | major as often as minor | 3 major, 5 minor |
-| Chords | a held layer under the leads: open fifths, inversions, sevenths; 2-4 a loop | **no third** in 5 of 8: stacked fifths, a ninth on top; 1-2 bars each |
-| Plucks | three layers, below | arpeggio over 2-3 octaves, half a bar long, doubled |
-| Leads | one-bar cell with small changes | sparse, very high, 2-4 notes with gaps |
+| Chords | a layer under the leads, mostly held: open fifths, inversions, sevenths; 2-4 a loop | **no third** in 5 of 8: stacked fifths or fourths, sometimes a ninth on top; 1-2 bars each |
+| Plucks | three layers in 4 of 7 newer ones, below | arpeggio over 2-3 octaves, half a bar or a bar long, sometimes doubled |
+| Leads | one-bar cell with small changes | sparse, often very high, 2-4 notes with gaps |
 | Voice | rare | **chopped voice or sample in 10 of 21** |
 | Snare | clap on 3, two samples | clap on 3 **and a snare on step 3**: 11 of 15 |
-| 808 | steps 1, 5, 7, 11, 13 | 20 steps, then 12; never a gap |
+| 808 | mostly steps 1, 5, 7, 11, 13 | often 20 steps, then 12 (5 of 11); never a gap |
 
 ## Pluck in three layers
 
 Several of the newer Che beats build one pluck like a small band:
 
-1. **Low:** a line that moves in eighths or sixteenths.
+1. **Low:** a line that moves.
 2. **Middle:** one note, hammered.
 3. **High:** a few answers, far apart.
 
-On one sound or three. Staircases of sixteenths over two octaves, up and down, belong here too.
+On one sound or three. Staircases of sixteenths over two octaves or more, up and down, belong here too.
 
 ## Hollow chords
 

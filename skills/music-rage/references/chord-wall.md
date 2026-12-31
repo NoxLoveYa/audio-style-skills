@@ -1,7 +1,7 @@
 # Chord wall and cloud
 
 The pretty side: rich chords carry the beat, copied to many sounds. Two relatives: the **wall** (one stab a beat, piano and synths) and the **cloud**
-(open chords, dense arpeggios, everything chopped once more).
+(open chords, dense arpeggios, often chopped once more).
 
 ## Touchstones
 
@@ -15,11 +15,11 @@ From 18 SLAYR and 15 Misogi or Ginseng beats of one producer. Drums and 808: `re
 | | Wall (SLAYR) | Cloud (Misogi, Ginseng) |
 |---|---|---|
 | Tempo | 128-157, middle 143 | 135-156, middle 142 |
-| Chords | sevenths, ninths, sus in 16 of 16 | open: fifths, sus2, add9, often **no third** |
-| Colour | major sevenths, the IV chord; no notes outside the key | major or five-note scale, no dark notes |
-| Rhythm of the chords | **one stab a beat, three quarters of it long** | 1-2 a bar, changing off the bar line; or struck in eighths |
-| Copied to | piano, pad, 2-4 synths: 18 of 18 | 2-4 sounds: 7 of 15 |
-| Motion | two or three small leads in turn, a run at the end | arpeggio in 14 of 15, very high |
+| Chords | sevenths, ninths, sus or added notes in 16 of 16 | open: fifths, sus2, add9, often **no third** |
+| Colour | major sevenths, the IV chord; no notes outside the key | major or five-note scale, no dark notes (5 rolls) |
+| Rhythm of the chords | most often **one stab a beat, three quarters of it long** | 1-2 a bar, changing off the bar line; or struck in eighths or quarters |
+| Copied to | two or more sounds (piano, pad, synths): 18 of 18 | 2-4 sounds: 7 of 15 |
+| Motion | two or three small leads in turn, sometimes a run at the end | arpeggio in 14 of 15, high |
 | Chopped again | in 2-3 | **9 of 15** |
 | Kick | in 4 of 18 | in none |
 
@@ -30,11 +30,11 @@ chords   x--. x--. x--. x--.     every beat, a short breath after each
 ```
 
 1. **One roll.** A home chord with a seventh or ninth and a neighbour. Four ways that came back: one chord for the whole loop; two that swap every
-   bar or every beat; three or four with a common note that stays; new chords over a held bass.
+   bar or every beat; three or more, some with notes that stay; new chords over a held bass.
 2. **Good pairs:** IV major seventh to the home chord (longing); i minor seventh to the major seventh a half step above (dark and pretty, the
    "hard" version).
-3. **Copy it** to piano, pad, and two synths. Root doubled an octave down. Between about middle C and two octaves up.
-4. **A pulse part:** one or two notes of the chord, hit over and over.
+3. **Copy it** to piano, pad, and two synths. Root doubled an octave down. Mostly from an octave under middle C to an octave over it.
+4. **A pulse part:** the chord, or a few of its notes, hit over and over.
 5. **Leads:** two or three, each only a few notes, **each with its own gaps**: one plays in bars 1 and 3, the other answers.
 6. **A run** up or down over several octaves in the last half bar.
 7. The 808 very low, about 31-46 Hz, on the roots, no slides.

@@ -51,7 +51,7 @@ sine. If the sine is gone after distortion, split: distort a copy with the lows 
   `drums-and-808.md`.
 - Two 808 samples that take turns, one a bar or one a section, keep a short loop alive.
 - In the high octave for one note, as a fill.
-- Range: about 33-55 Hz in rage beats we measured, a little higher elsewhere `(?)`. A song in E or F sits well; in C you choose between very low and rather high.
+- Range: mostly 31-55 Hz in rage beats we measured, a little higher elsewhere `(?)`. A song in E or F sits well; in C you choose between very low and rather high.
 
 ## With a kick
 

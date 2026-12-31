@@ -35,7 +35,7 @@ Go in this order: sheet, then the sharp frames, then numbers for what the pictur
 - **One sharp frame for every new caption or window.** On the sheet, plugin and preset names cannot be read and are easily missed.
 - **Knobs move while the maker talks.** Take the frame at the **end** of each step.
 - **Read notes with the keys.** Count rows from a labelled C, count columns from the bar lines. FL Studio's C5 is middle C.
-- **The project name in the title bar** often holds tempo and key ("0470 ... B.153 F MIN"), and the playlist the name of every drum and preset.
+- **The project name in the title bar** often holds tempo and key ("0470 ... B.153 F MIN"), and the playlist often names the drums and presets.
 - **Drum grid without ears:** the playlist draws the notes of each drum track. Count them against the bar lines, then check hats with `hits`.
 - Trust **intervals** over note names: a project may be tuned up or down as a whole.
 - **Small overview above a piano roll** shows the bars outside the window: enough to see that bars 3 and 4 differ.
