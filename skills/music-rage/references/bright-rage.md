@@ -46,7 +46,7 @@ stutter               sixteenths, eighths and quarters mixed unevenly
 1. Two chords with sevenths or ninths, in one of the pulses. If they are not pretty alone, stop here and change them.
 2. Copy the roll to a second and third sound: one body, one edge, one sparkle.
 3. Arpeggio an octave or two higher, low in level.
-4. 808 with long notes, no kick, clap on 3, hats, a second snare.
+4. 808 with long notes, no kick, clap on beat 3, hats, a second snare.
 5. Two small leads that take turns.
 6. Render the melody, chop or reverse it, lay it back quietly.
 7. Holes: cut the whole mix for a moment before the loop turns.

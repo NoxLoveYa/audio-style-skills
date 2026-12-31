@@ -19,7 +19,7 @@ From 17 Che and 21 Nettspend beats of one producer. Drums and 808: `references/d
 | Plucks | three layers in 4 of 7 newer ones, below | arpeggio over 2-3 octaves, half a bar or a bar long, sometimes doubled |
 | Leads | one-bar cell with small changes | sparse, often very high, 2-4 notes with gaps |
 | Voice | rare | **chopped voice or sample in 10 of 21** |
-| Snare | clap on 3, two samples | clap on 3 **and a snare on step 3**: 11 of 15 |
+| Snare | clap on beat 3, two samples | clap on beat 3 **and a snare on step 3**, just after the bar line: 11 of 15 |
 | 808 | mostly steps 1, 5, 7, 11, 13 | often 20 steps, then 12 (5 of 11); never a gap |
 
 ## Pluck in three layers
@@ -51,7 +51,7 @@ Take one the person may use: `music-sounds`, its `resampling.md` and `voices.md`
 1. Hollow or held chords, two for four bars, quiet.
 2. A pluck in three layers, high.
 3. The 808: one long note, change on step 5 of the second bar.
-4. Clap on 9, thin snare on 3, sixteenth hats, open hat on 5 in one bar and 13 in the next.
+4. In steps of 16: clap on 9, thin snare on 3, hats on all, open hat on 5 in one bar and 13 in the next.
 5. A chopped voice **or** a lead, not both at once.
 6. One drone: a single held note, very quiet, for the whole loop.
 7. Render, reverse or drop the pitch of one layer by 1 or 2 semitones, and put it back.

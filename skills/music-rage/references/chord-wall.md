@@ -48,7 +48,7 @@ One lead was shown whole, in FL's 3x Osc: saw; square an octave down; noise two 
 3. Copy the melody to two more sounds.
 4. **Render the loop, drop it 3 or 5 semitones, slice it, play a new line with the slices.** This is the signature. More ghosts from the same
    recording: reversed; an octave down and reversed; at half speed. `music-sounds`, its `resampling.md`.
-5. Sixteenth hats, clap on 3, no kick, 808 long.
+5. Sixteenth hats, clap on beat 3, no kick, 808 long.
 
 ## As a prompt
 

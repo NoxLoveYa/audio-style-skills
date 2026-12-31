@@ -72,7 +72,7 @@ shown: equaliser, fast distortion, OTT, then rhythmic multi-effects.
 1. Choose the root and hold it. Find the half step that hurts.
 2. A cell of three notes in eighths. Copy it up one and two octaves, on other sounds.
 3. The 808 on the root, then on the half step or the octave. Change it off the bar line.
-4. Clap on 3, gallop hats, a second snare around the bar line.
+4. Clap on beat 3, gallop hats, a second snare around the bar line.
 5. A lead with three long notes. A run in the last half bar.
 6. Gate or stutter one layer.
 7. Clip, and stop while the cell can still be hummed.
@@ -98,5 +98,5 @@ hook out for the calm version, keep 808 and hum.
 
 ## Check
 
-Look: is there one note that never moves, and one neighbour? Measure: bass notes, energy under 120 Hz, clap on 3. Ask: "Threatening or just loud?"
+Look: is there one note that never moves, and one neighbour? Measure: bass notes, energy under 120 Hz, clap on beat 3. Ask: "Threatening or just loud?"
 "Hum the riff."
