@@ -34,13 +34,15 @@ Small jobs need one or two of these.
 
 | They say | Load |
 |---|---|
-| rage, melodic or bright rage, hyperpop trap, plugg, pluggnb, jerk, hoodtrap, digicore, a "type beat" of that scene, chiptune over 808s | `music-rage` |
+| rage, melodic or bright rage, hyperpop trap, plugg, pluggnb, jerk, hoodtrap, digicore, electro or dance rap, a "type beat" of that scene, chiptune over 808s | `music-rage`: its first question is the kick |
 | trap, drill, phonk, boom bap, lo-fi | `music-production`: its `beats.md` and `style-map-beats.md` |
 | house, techno, trance, future bass, synthwave, chiptune | its `electronic.md` |
 | funk, acid jazz, jazz, blues, bossa nova, city pop | its `jazz-and-funk.md` |
 | rock, metal; anime opening, J-pop | its `rock-and-metal.md`; `anime-opening.md` |
 | pop, ballad; piano; orchestra, epic | its `pop-and-ballad.md`; `piano-and-chamber.md`; `orchestration.md` |
 | horror, suspense, film score | its `film-score.md` |
+
+**The label is a hint, the drums decide.** A kick on every beat is dance music, whoever the artist is; then load the dance page too.
 
 Those pages sit in the `references` folder of `music-production`, another project's skill. Its pages say what a style is made of even when
 the person builds the track in their own program. Not installed, or not listed: write the half-page in `references/fundamentals.md`.

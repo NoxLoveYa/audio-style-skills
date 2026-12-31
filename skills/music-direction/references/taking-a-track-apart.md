@@ -32,18 +32,31 @@ t/venv/.../yt-dlp --no-playlist --write-info-json -o "t/clip.%(ext)s" LINK
 
 Go in this order: sheet, then the sharp frames, then numbers for what the picture does not show.
 
+- **One sharp frame for every new caption or window.** On the sheet, plugin and preset names cannot be read and are easily missed.
 - **Knobs move while the maker talks.** Take the frame at the **end** of each step.
 - **Read notes with the keys.** Count rows from a labelled C, count columns from the bar lines. FL Studio's C5 is middle C.
 - **Small overview above a piano roll** shows the bars outside the window: enough to see that bars 3 and 4 differ.
 - **Tempo off the screen:** the playhead crosses one bar in 240 / BPM seconds. Two frames are enough, and they beat a doubtful estimate.
-- **Speech:** a speech model gives the steps; plugin names come out wrong ("mini-quave cable" was "unique wavetables"). Check them against
-  the words and windows on screen.
+- **Speech:** a speech model gives the steps. Set `HF_HOME` to the temporary folder first, or the model stays on the PC. Hand it raw sound
+  (its own file reader breaks with some versions), and name the CPU, or it looks for a graphics card. `small.en` is English only, `small` is not:
+
+```text
+ffmpeg -i clip.mp4 -ac 1 -ar 16000 -f f32le talk.raw
+
+import numpy as np
+from faster_whisper import WhisperModel
+model = WhisperModel("small.en", device="cpu", compute_type="int8")
+for s in model.transcribe(np.fromfile("talk.raw", np.float32))[0]:
+    print(f"{s.start:.1f} {s.text}")
+```
+
+  Plugin names come out wrong ("mini-quave cable" was "unique wavetables"): check them against the words and windows on screen.
 
 ## 3. Measure one part at a time
 
 - Breakdown videos play parts alone. Give `--from` and `--to` for each; a full mix hides nearly everything.
 - Compare a step with the one before: what did it change in level, top, width?
-- Tempo estimates may be half or double. Key estimates mix up a key with its relative: the bass decides.
+- Tempo estimates may be half or double, and a part without drums can be a beat or two off: measure where the kick plays. Key estimates mix up a key with its relative: the bass decides.
 - `pitch` follows one line. With chords under it, trust only what repeats.
 
 ## 4. What it cannot tell

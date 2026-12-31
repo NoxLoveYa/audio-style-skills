@@ -15,6 +15,8 @@ A lead is the thing they hum. It needs a clear pitch, a place in the middle or t
 
 ## Make it sing
 
+Not every lead does. Copying one? Look or measure first whether it slides at all: chip, trance and electro leads jump cleanly from note to note.
+
 A singer has one voice, slides between notes, swoops into long ones and shakes them. **Most of it is in the notes, not in the synth.**
 
 1. **Mono and legato on, glide on**, only between notes that overlap (in Serum "Always" stays off). About a third of the knob *(tutorial)*;

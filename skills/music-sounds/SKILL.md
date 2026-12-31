@@ -33,10 +33,18 @@ Pointers, not rules. The style decides **which** sound, these pages **how**. Loa
 - **Record it and treat it again.** A sound printed to audio is the same on every hit and can be crushed, cut and pitched a second time.
   Most sounds that seem impossible went through this twice.
 - **Notes make sounds.** Overlaps, very short notes and gaps do as much as the synth: `references/leads.md`.
-- **Layers have jobs.** One for weight, one for character, one for width. A layer you cannot miss when muted goes out.
+- **Layers have jobs.** One for weight, one for character, one for width. A layer that nobody misses when it is muted goes out.
+
+## Pumping
+
+Synths and bass drop in level at each kick and swell back. It makes room for the kick and is the groove of most dance music. It shows as a dip
+once a beat: in one dance rap track about 30 dB, for a tenth of a second.
+
+- **With an LFO on level** (Vital, Serum): synced to 1/4, starts at the bottom, up within a quarter of the beat, then flat. Exact, no kick needed.
+- **With a compressor** that listens to the kick (sidechain), or a volume tool on the mixer (Gross Beat in FL Studio).
+- Pump everything but drums and voice, the bass most. A little is glue, a lot is the style.
 
 ## How parts share the space
-
 | Range | Owner |
 |---|---|
 | under 60 Hz | the sub or 808 alone |

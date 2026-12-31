@@ -48,7 +48,8 @@ The chord one note at a time. Old consoles did it because they had few voices; i
 - **In groups of three over four:** the pattern shifts against the bar and stays interesting for longer.
 - **With holes:** a rhythm, more human.
 - Chord tones only, so it can go very high and very fast without a wrong note.
-- Keep it low in level. It should be missed when muted, not noticed when on.
+- **As shimmer** keep it low in level: missed when muted, not noticed when on. **As the hook** (electro, trance) it is the lead: in front, few notes,
+  one leap to remember, pumping with the kick.
 - Change the direction or one note when the loop comes round.
 
 ## Pads
