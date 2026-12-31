@@ -8,6 +8,7 @@ from pathlib import Path
 
 INSTALLER = Path(__file__).resolve().parents[1] / "install.ps1"
 SHELL = shutil.which("pwsh") or shutil.which("powershell")
+HIDDEN = "  audio-style-skills: true\n  opencode/autoinvoke: false\n"
 
 
 def skill(folder, name, body="", metadata="  audio-style-skills: true\n"):
@@ -27,9 +28,8 @@ class Install(unittest.TestCase):
         repo, self.target = root / "repo", root / "target"
         repo.mkdir()
         self.installer = Path(shutil.copy(INSTALLER, repo))
-        hidden = "  audio-style-skills: true\n  opencode/autoinvoke: false\n"
         skill(repo / "skills", "audio-direction", "Then `audio-sources`: run `python scripts/audio.py measure x`.")
-        sources = skill(repo / "skills", "audio-sources", "See `scripts/audio.py`.", hidden)
+        sources = skill(repo / "skills", "audio-sources", "See `scripts/audio.py`.", HIDDEN)
         (sources / "scripts").mkdir()
         (sources / "scripts" / "audio.py").write_text("", encoding="utf-8")
 
@@ -59,6 +59,19 @@ class Install(unittest.TestCase):
             code, output = self.run_installer(*options)
             self.assertEqual(code, 0, output)
         self.assertEqual(list(self.target.iterdir()), [])
+
+    def test_a_hidden_skill_needs_only_one_of_the_two_entries_to_name_it(self):
+        skills = self.installer.parent / "skills"
+        with (skills / "audio-direction" / "SKILL.md").open("a", encoding="utf-8", newline="\n") as file:
+            file.write("For music: `music-direction`.\n")
+        skill(skills, "music-direction", "Also `audio-direction`. Then `music-ear`, or `music-production`.")
+        skill(skills, "music-ear", metadata=HIDDEN)
+        code, output = self.run_installer("-Check")
+        self.assertEqual(code, 0, output)
+        skill(skills, "music-lost", metadata=HIDDEN)
+        code, output = self.run_installer("-Check")
+        self.assertNotEqual(code, 0, output)
+        self.assertIn("music-lost", output)
 
 
 if __name__ == "__main__":
