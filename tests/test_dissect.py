@@ -81,6 +81,17 @@ class Dissect(unittest.TestCase):
         found = self.numbers("measure", self.wav("g.wav", song))["key"]
         self.assertEqual(found["best"][0]["key"], "G major", found)
 
+    def test_a_key_the_bass_disputes_is_not_called_clear(self):
+        def part(bass, seconds):  # D and A on top: by its notes alone this is D major
+            hz = [440 * 2 ** ((m - 69) / 12) for m in (bass, 50, 62, 69, 74, 71)]
+            low, *top = [tone(np.full(int(seconds * RATE), h), harmonics=4) for h in hz]
+            return low + sum(top) / len(top)
+
+        found = self.numbers("measure", self.wav("dg.wav", np.concatenate([part(31, 2), part(33, 1)])))["key"]
+        self.assertEqual(found["sure"], "a guess", found)
+        self.assertIn("G major", [b["key"] for b in found["best"]], found)
+        self.assertEqual((found["first_bass"], list(found["bass"])), ("G", ["G", "A"]), found)
+
     def test_a_bass_note_is_named(self):
         data = self.numbers("measure", self.wav("g1.wav", 0.5 * np.sin(2 * np.pi * 49 * times(2))))
         for row in data["rows"]:
@@ -105,6 +116,37 @@ class Dissect(unittest.TestCase):
         for label, clean in (("moving", moving), ("steady", tone(np.full(len(t), 440.0), rate))):
             found = self.numbers("crush", self.wav(f"{label}.wav", clean, rate), "--from", 0, "--to", 2)
             self.assertEqual(found["verdict"], "no sign", (label, found))
+
+    def test_crush_survives_aac_and_a_clean_sound_after_it(self):
+        rate = 45710
+        held = tone(350 + 100 * times(1, rate), rate)[np.arange(rate) // 7 * 7]
+        clean = tone(300 + 60 * times(3, rate), rate)
+        mix, lossy = self.wav("mix.wav", np.concatenate([held, clean]), rate), self.folder / "lossy.m4a"
+        subprocess.run(["ffmpeg", "-v", "error", "-nostdin", "-i", str(mix), "-c:a", "aac", "-b:a", "96k",
+                        "-ar", "44100", str(lossy)], check=True, timeout=60)
+        found = self.numbers("crush", lossy)
+        self.assertTrue(found["verdict"].startswith("crushed"), found)
+        self.assertAlmostEqual(found["axis_hz"], rate / 7, delta=rate / 700)
+
+    def test_the_bass_picture_is_on_time(self):
+        t = times(3)
+        hz = np.where((t >= 1.2) & (t < 2.2), 55.0, 49.0)  # G1, A1, G1
+        done = self.run_tool("picture", self.wav("notes.wav", tone(hz, harmonics=1)), "--out", self.folder)
+        self.assertEqual(done.returncode, 0, done.stderr)
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-nostdin", "-i", str(self.folder / "notes-bass.png"),
+                              "-f", "rawvideo", "-pix_fmt", "gray", "-"], capture_output=True, check=True, timeout=60)
+        image = np.frombuffer(raw.stdout, np.uint8).reshape(840, 1680).astype(float)
+        ticks = np.flatnonzero(image[814] > 128)  # the long ticks of the time axis, one every 0.2 s
+        self.assertEqual(len(ticks), 16, ticks)
+        plot = image[8:808, 56:1656]
+        line = np.clip(plot - plot.max(axis=0) + 8, 0, None)
+        found = 300 - (np.arange(800) @ line / line.sum(axis=0)) * 280 / 799
+        changes = np.flatnonzero(np.diff(found > 52)) + 1
+        at = (changes + 56 - ticks[0]) / (ticks[-1] - ticks[0]) * 3
+        self.assertEqual(len(at), 2, at)
+        np.testing.assert_allclose(at, [1.2, 2.2], atol=0.1)
+        for note, part in ((49, found[100:540]), (55, found[740:1070])):
+            self.assertAlmostEqual(float(np.median(part)), note, delta=1)
 
     def test_nothing_is_overwritten_without_force(self):
         video = self.folder / "clip.mp4"

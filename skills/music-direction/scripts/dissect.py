@@ -32,8 +32,9 @@ class Problem(Exception):
     pass
 
 
-def run(command):
-    done = subprocess.run(command, capture_output=True, timeout=600, stdin=subprocess.DEVNULL, check=False)
+def run(command, data=None):
+    feed = {"stdin": subprocess.DEVNULL} if data is None else {"input": data}
+    done = subprocess.run(command, capture_output=True, timeout=600, check=False, **feed)
     if done.returncode:
         lines = done.stderr.decode("utf-8", "replace").strip().splitlines()
         # At -v error the first line names the cause; the last only says that nothing was written.
@@ -196,11 +197,15 @@ def tempo(x):
 
 
 def key(x):
-    """Chroma from the spectral peaks of 50-2000 Hz, correlated with the Krumhansl profiles."""
+    """Chroma of the peaks of 50-2000 Hz against the Krumhansl profiles, plus the notes the bass holds: relatives and
+    fifth neighbours share nearly all their notes, so the profile alone cannot settle which of them it is."""
     size = 16384
-    pitches, weights = [], []
+    pitches, weights, lows = [], [], []
     for block in spectra(x, size, 4096, np.hanning(size)):
         for mag in block:
+            k, height = spectral_peaks(mag[:200 * size // RATE], -40)
+            keep = (k >= 25 * size / RATE) & (k < 130 * size / RATE)
+            lows.append(max(zip(height[keep], k[keep] * RATE / size), default=(0, 0)))
             if mag.max() < 1:
                 continue
             k, height = spectral_peaks(mag, -30)
@@ -214,11 +219,43 @@ def key(x):
     tuning = float(np.angle(np.sum(weight * np.exp(2j * np.pi * pitch))) / (2 * np.pi))
     chroma = np.bincount(np.round(pitch - tuning).astype(int) % 12, weight, minlength=12)
     chroma /= chroma.max()
-    scores = [(float(np.corrcoef(chroma, np.roll(profile, root))[0, 1]), f"{NOTES[root]} {mode}")
-              for mode, profile in (("major", MAJOR), ("minor", MINOR)) for root in range(12)]
-    best = sorted(scores, reverse=True)[:3]
-    return {"best": [{"key": k, "correlation": round(c, 2)} for c, k in best],
-            "sure": "a guess" if best[0][0] < 0.6 or best[0][0] - best[1][0] < 0.08 else "fairly clear",
+
+    # A bass note counts when it is within 26 dB of the loudest one and stays for three steps (about 0.25 s).
+    floor = max(0.05 * max(height for height, _ in lows), 0.00025 * size)
+    held, first, total = np.zeros(12), None, 0
+    for note, steps in itertools.groupby(round(float(midi_of(hz)) - tuning) if height > floor else None
+                                         for height, hz in lows):
+        steps = len(list(steps))
+        if note is not None and steps >= 3:
+            first = note % 12 if first is None else first
+            held[note % 12] += steps
+            total += steps
+    held /= max(total, 1)
+
+    keys = []
+    for mode, profile, shift in (("major", MAJOR, 0), ("minor", MINOR, 3)):
+        for root in range(12):
+            fit = float(np.corrcoef(chroma, np.roll(profile, root))[0, 1])
+            keys.append((fit + 0.3 * held[root] + 0.1 * (root == first), fit, (root + shift) % 12, root,
+                         f"{NOTES[root]} {mode}"))
+    keys.sort(reverse=True)
+    score, fit, signature, root, _ = keys[0]
+    # Related: at most one note of the scale differs (the relative, the keys a fifth away and their relatives).
+    close = [k for k in keys[1:] if k[0] > score - (0.15 if (k[2] - signature) % 12 in (0, 5, 7) else 0.08)]
+    plain = max(keys, key=lambda k: k[1])
+    why = (f"{' and '.join(k[4] for k in close[:2])} cannot be ruled out" if close else
+           f"the notes alone say {plain[4]}, the bass moves it" if fit < plain[1] else
+           "the notes fit no key well" if fit < 0.6 else
+           "no steady bass note to confirm it" if not total else
+           "the bass is mostly on another note" if held[root] < held.max() else "")
+    sets = sorted(((float(chroma[(start + np.array([0, 2, 4, 5, 7, 9, 11])) % 12].sum() / chroma.sum()), start)
+                   for start in range(12)), reverse=True)
+    return {"best": [{"key": k[4], "score": round(float(k[0]), 2), "correlation": round(k[1], 2)} for k in keys[:3]],
+            "sure": "a guess" if why else "fairly clear", "why": why,
+            "scales": [{"notes": " ".join(NOTES[(start + i) % 12] for i in (0, 2, 4, 5, 7, 9, 11)),
+                        "share": round(share, 2)} for share, start in sets[:2]],
+            "bass": {NOTES[i]: round(float(held[i]), 2) for i in np.argsort(-held, kind="stable") if held[i]},
+            "first_bass": None if first is None else NOTES[first],
             "tuning_cents": round(tuning * 100),
             "chroma": {note: round(float(v), 2) for note, v in zip(NOTES, chroma)}}
 
@@ -282,8 +319,14 @@ def cmd_measure(args):
     if not k:
         lines.append("key n/a (no tones found)")
     else:
-        best = " | ".join(f"{b['key']} {b['correlation']:.2f}" for b in k["best"])
-        lines.append(f"key ({k['sure']}): {best}  tuning {k['tuning_cents']:+d} cents")
+        best = " | ".join(f"{b['key']} {b['score']:.2f} (notes alone {b['correlation']:.2f})" for b in k["best"])
+        sure = f"{k['sure']}: {k['why']}" if k["why"] else k["sure"]
+        lines.append(f"key ({sure}): {best}  tuning {k['tuning_cents']:+d} cents")
+        lines.append("scale notes that fit best: " + "; next: ".join(
+            f"{s['notes']} ({100 * s['share']:.0f} % of the tone energy)" for s in k["scales"]))
+        held = ", ".join(f"{note} {100 * share:.0f} %" for note, share in k["bass"].items())
+        lines.append(f"bass notes held under 130 Hz: {held} (share of their time); first heard {k['first_bass']}"
+                     if held else "bass notes held under 130 Hz: none")
         lines.append("chroma " + " ".join(f"{note}:{v:.2f}" for note, v in k["chroma"].items()))
     lines.append(f"{'time':>8} {'rms dB':>7} {'width':>5} " + " ".join(f"{b:>7}" for b in BAND_NAMES)
                  + "  strongest under 130 Hz   (bands: % of energy)")
@@ -383,7 +426,7 @@ def track(x, rate, low, high):
         bend = a - 2 * b + c
         return midi_of(rate / (lag + (0.5 * (a - c) / bend if bend > 0 else 0)))
 
-    midi = np.full(count, np.nan)
+    midi, weak = np.full((2, count), np.nan)
     for i, curve in enumerate(curves):
         under = np.flatnonzero(curve[shortest:longest] < 0.15)
         if not under.size:  # noise lifts every dip: still the shortest period near the best, not a multiple of it
@@ -392,8 +435,19 @@ def track(x, rate, low, high):
         lag = shortest + int(under[0])
         while lag < longest and curve[lag + 1] < curve[lag]:
             lag += 1
-        if curve[lag] < 0.25 and loud[i] > gate:
-            midi[i] = refine(curve, lag)
+        if curve[lag] < 0.45 and loud[i] > gate:
+            weak[i] = refine(curve, lag)
+            if curve[lag] < 0.25:
+                midi[i] = weak[i]
+    # A steady stretch of 30 ms grows over weaker dips that carry its pitch on; noise alone starts few of them.
+    grown = np.zeros(count, bool)
+    for i in range(count - 2):
+        if np.ptp(midi[i:i + 3]) < 1:
+            grown[i:i + 3] = True
+    for step in (1, -1):
+        for i in range(count)[::step][1:]:
+            if not grown[i] and grown[i - step] and abs(weak[i] - midi[i - step]) < 1:
+                midi[i], grown[i] = weak[i], True
     fixed = midi.copy()
     for i in np.flatnonzero(np.isfinite(midi)):
         around = midi[max(i - 5, 0):i + 6]
@@ -528,11 +582,13 @@ def crush(x, midi):
             marks[n - 1, np.searchsorted(grid, a - 15):np.searchsorted(grid, a + 15)] = True
         count = marks.sum(axis=0)
         frames.append((f0, axis, np.where(count >= 3, count, 0)))
-    result = {"axis_hz": None, "agree": 0, "voiced": len(frames), "verdict": "no sign", "why": ""}
+    result = {"axis_hz": None, "agree": 0, "showing": 0, "next": 0, "voiced": len(frames),
+              "verdict": "no sign", "why": ""}
     if len(frames) < 3:
         return {**result, "verdict": "not certain", "why": "under 3 voiced frames to vote"}
-    votes = np.sum([orders > 0 for _, _, orders in frames], axis=0)
-    if votes.max() < max(3, 0.2 * len(frames)):
+    shows = np.array([orders > 0 for _, _, orders in frames])
+    votes, showing = shows.sum(axis=0), int(shows.any(axis=1).sum())
+    if votes.max() < 3:
         return result
     # The winner shows the most orders of pairs over all frames, not only the most frames.
     weight = np.sum([orders for _, _, orders in frames], axis=0)
@@ -544,16 +600,23 @@ def crush(x, midi):
             peak = int(near[np.argmax(weight[near])])
             break
     agreeing = [(f0, axis) for f0, axis, orders in frames if orders[peak]]
+    # Chance spreads its pairs over many axes. A crusher gives one that is far ahead, at whatever the pitch.
+    other = (np.abs(grid - grid[peak]) > 60) & (np.abs(grid - 2 * grid[peak]) > 60)
+    rival = int(votes[other].max())
+    clear = len(agreeing) >= max(6, showing / 3, 2 * rival)
+    if not agreeing or not clear and votes.max() < 0.2 * len(frames):
+        return result
     close = np.concatenate([axis[np.abs(axis - grid[peak]) <= 20] for _, axis in agreeing])
     pitches = [f0 for f0, _ in agreeing]
     low, high = np.percentile(pitches, [10, 90])
-    result.update(axis_hz=round(float(np.median(close))), agree=len(agreeing),
+    result.update(axis_hz=round(float(np.median(close))), agree=len(agreeing), showing=showing, next=rival,
                   pitch_hz=[round(float(low)), round(float(high))])
     if high / low < 1.06:
         return {**result, "verdict": "not certain",
                 "why": "the pitch hardly moves, so other axes (R + a multiple of the pitch) fit too"}
-    if len(agreeing) < max(5, 0.35 * len(frames)):
-        return {**result, "verdict": "not certain", "why": "too few frames agree"}
+    if not clear:
+        return {**result, "verdict": "not certain",
+                "why": "it takes 6 frames that agree, a third of those with pairs and twice the next axis"}
     return {**result, "verdict": f"crushed at about {result['axis_hz']} Hz"}
 
 
@@ -563,8 +626,9 @@ def cmd_crush(args):
     result = crush(load(args.path, start, end).mean(axis=1), midi)
     lines = []
     if result["axis_hz"]:
-        lines.append(f"mirror axis {result['axis_hz']} Hz: {result['agree']} of {result['voiced']} voiced frames agree "
-                     f"(pitch {result['pitch_hz'][0]}-{result['pitch_hz'][1]} Hz)")
+        lines.append(f"mirror axis {result['axis_hz']} Hz: {result['agree']} of {result['showing']} frames that show "
+                     f"pairs agree, {result['next']} on the next axis (pitch {result['pitch_hz'][0]}-"
+                     f"{result['pitch_hz'][1]} Hz, {result['voiced']} voiced frames looked at)")
     else:
         lines.append(f"no common mirror axis in {result['voiced']} voiced frames")
     lines.append(f"verdict: {result['verdict']}" + (f" ({result['why']})" if result["why"] else ""))
@@ -584,9 +648,9 @@ def claim(args, outputs):
         out.parent.mkdir(parents=True, exist_ok=True)
 
 
-def write(args, command, out):
+def write(args, command, out, data=None):
     run(["ffmpeg", "-v", "error", "-nostdin", "-y" if args.force else "-n", *command, "-frames:v", "1",
-         "-update", "1", os.path.abspath(out)])
+         "-update", "1", os.path.abspath(out)], data)
 
 
 def grab(path, seconds, out, filters):
@@ -653,6 +717,43 @@ def cmd_frame(args):
             print(f"{out}  ({seconds:.3f} s)")
 
 
+def bass_pixels(x):
+    """20-300 Hz of samples at 2000 Hz as an RGB image with its axes. showspectrumpic draws this range with a window
+    of most of a second that ends at its column, so notes come out late; here each window is centred on its column."""
+    size, seconds = 500, len(x) / 2000
+    window = np.hanning(size)
+    centres = ((np.arange(1600) + 0.5) * len(x) / 1600).astype(int)
+    bins = np.round(np.linspace(300, 20, 800) * 8192 / 2000).astype(int)
+    padded = np.pad(x, size // 2)
+    mag = np.concatenate([np.abs(np.fft.rfft(padded[part[:, None] + np.arange(size)] * window, 8192))[:, bins]
+                          for part in np.array_split(centres, 8)])
+    level = 20 * np.log10(mag.T * 2 / window.sum() + 1e-9)
+    image = np.zeros((840, 1680, 3), np.uint8)
+    colours = ((0, 0, 0), (0, 0, 90), (120, 0, 120), (225, 0, 0), (255, 200, 0), (255, 255, 255))
+    for channel, values in enumerate(zip(*colours)):
+        image[8:808, 56:1656, channel] = np.interp(level, [-80, -60, -45, -30, -15, 0], values)
+
+    def label(text, left, top):
+        for i, char in enumerate(text):  # 3x5 glyphs, doubled
+            bits = (0x7B6F, 0x2C97, 0x73E7, 0x73CF, 0x5BC9, 0x79CF, 0x79EF, 0x7249, 0x7BEF, 0x7BCF,
+                    0x0002)["0123456789.".index(char)]
+            glyph = np.array([bits >> (14 - bit) & 1 for bit in range(15)], np.uint8).reshape(5, 3) * 255
+            image[top:top + 10, left + 8 * i:left + 8 * i + 6] = glyph.repeat(2, 0).repeat(2, 1)[:, :, None]
+
+    for hz in range(20, 301, 20):
+        row = 8 + round((300 - hz) / 280 * 799)
+        image[row, 48:56] = 255
+        label(str(hz), 20, min(row - 4, 800))
+    step = next((s for s in (0.1, 0.2, 0.5, 1, 2, 5, 10, 20, 30, 60) if seconds / s <= 20), 300)
+    for i in range(int(seconds / step * 5 + 1e-6) + 1):
+        column = 56 + int(i * step / 5 / seconds * 1600)
+        image[808:816 if i % 5 == 0 else 812, column] = 255
+        if i % 5 == 0:
+            text = f"{round(i * step / 5, 1):g}"
+            label(text, column - 4 * len(text), 820)
+    return image
+
+
 def cmd_picture(args):
     start, end, _ = time_range(args)
     if not probe(args.path)[1]:
@@ -661,13 +762,16 @@ def cmd_picture(args):
     stem = Path(args.path).stem + tag
     full, bass = Path(args.out, f"{stem}-full.png"), Path(args.out, f"{stem}-bass.png")
     claim(args, [full, bass])
-    views = [(full, "showspectrumpic=s=1600x800:legend=1", "0-24000 Hz"),
-             (bass, "aresample=2000,showspectrumpic=s=1600x800:legend=1:start=20:stop=300:drange=80",
-              "20-300 Hz, for bass notes")]
     until = "the end" if end is None else f"{end:.2f} s"
-    for out, graph, what in views:
-        write(args, [*source(args.path, start, end), "-filter_complex", f"[0:a:0]{graph}"], out)
-        print(f"{out}: {what}; {start:.2f} s to {until} of the file (0 on its time axis is {start:.2f} s)")
+    span = f"{start:.2f} s to {until} of the file (0 on its time axis is {start:.2f} s)"
+    write(args, [*source(args.path, start, end), "-filter_complex",
+                 "[0:a:0]aresample=48000,showspectrumpic=s=1600x800:legend=1"], full)
+    print(f"{full}: 0-24000 Hz; {span}")
+    image = bass_pixels(load(args.path, start, end, 2000).mean(axis=1))
+    write(args, ["-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "1680x840", *INPUT_GUARD, "-i", "pipe:0"], bass,
+          image.tobytes())
+    print(f"{bass}: 20-300 Hz, for bass notes, black -80 to white 0 dBFS, plot at x 56-1655 and y 8 (300 Hz) to 807 "
+          f"(20 Hz); {span}")
 
 
 def emit(args, data, lines):
@@ -717,7 +821,7 @@ def main(argv=None):
         for tool in ("ffmpeg", "ffprobe"):
             if not shutil.which(tool):
                 raise Problem(f"{tool} is missing: install FFmpeg and put it on PATH")
-        if np is None and args.command in ("measure", "hits", "pitch", "crush"):
+        if np is None and args.command in ("measure", "hits", "pitch", "crush", "picture"):
             raise Problem("numpy is missing: python -m pip install numpy")
         if not Path(args.file).is_file():
             raise Problem(f"no such file: {args.file}")
